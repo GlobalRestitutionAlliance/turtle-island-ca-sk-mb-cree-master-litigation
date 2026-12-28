@@ -1,0 +1,21 @@
+# Vector index — SKELETONS derived 1:1 from README historical anchors. Zero asserted
+# content: every vector is PENDING_PRIMARY_SOURCE with null source hash. Upgrade only
+# via Phase F capture + Phase G citation population under
+# NO_VERIFIED_WITHOUT_LOCAL_HASHED_ARTIFACT.
+campaign: turtle-island-ca-sk-mb-cree-master-litigation
+generated_at: 2026-12-28T21:22:56Z
+vectors:
+  - vector_id: CRE-VEC-0001
+    title: "Treaty framework era (Treaties 1-11 lineage — verify numbering)"
+    era: PENDING
+    status: PENDING_PRIMARY_SOURCE
+    source_artifact_hash: null
+    linked_vectors: []
+    notes: "skeleton from README anchor; populate via Phase F/G"
+  - vector_id: CRE-VEC-0002
+    title: "Missing and Murdered Indigenous Women, Girls and 2S (MMIWG2S) inquiries (verify Canadian inquiry record)"
+    era: PENDING
+    status: PENDING_PRIMARY_SOURCE
+    source_artifact_hash: null
+    linked_vectors: []
+    notes: "skeleton from README anchor; populate via Phase F/G"

@@ -1,0 +1,13 @@
+# Agent registry — ACTIVE_SCAFFOLD entries only. Nothing is 'deployed'; each lane
+# awaits Phase F/G source work and Phase H counsel gating.
+campaign: turtle-island-ca-sk-mb-cree-master-litigation
+generated_at: 2026-12-28T21:22:56Z
+agents:
+  - id: "agent-forum-and-compliance-tracker"
+    scope: "Track legal-forum pathways, compliance dynamics, and documentation outputs relevant to the nêhiyawak (Plains & Cree Nations) claim against Canada; instrument focus: UNDRIP (2007); ICCPR; ICESCR. Movements in scope: Plains Cree Nations; Woods Cree / Swampy Cree Nations. Maintain PENDING_PRIMARY_SOURCE discipline; no legal conclusions without Phase H counsel gating."
+    source_families: ["UN/ICJ/regional forum records (verify applicable forum)", "Government declassification portals", "Parliamentary/congressional records", "NGO/human-rights documentation (corroboration)"]
+    status: ACTIVE_SCAFFOLD
+  - id: "agent-archives-and-source-digger"
+    scope: "Survey and access primary-source holdings for nêhiyawak (Plains & Cree Nations); priority portals: Library and Archives Canada; MMIWG2S inquiry records (verify); Specific Claims Tribunal Canada. Log access protocols, closure status, and retrieval paths; feed the Phase F capture queue (PUBLIC_CAPTURE_UNAUTHENTICATED by default)."
+    source_families: ["Library and Archives Canada", "MMIWG2S inquiry records (verify)", "Specific Claims Tribunal Canada"]
+    status: ACTIVE_SCAFFOLD
