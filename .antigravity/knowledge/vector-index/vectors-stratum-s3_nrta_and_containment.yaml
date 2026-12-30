@@ -42,7 +42,7 @@ vector_index:
     - CRE-0012
     - CRE-VEC-0001
     primary_source: Constitution Act, 1930 (cross-ref prairies-metis ledger)
-    corroborating_sources: turtle-island-ca-nunavut-inuit-master-litigation
+    corroborating_sources: turtle-island-ca-nu-nunavut-inuit-master-litigation
     source_families:
     - government_archive
     - research_lead
@@ -92,7 +92,7 @@ vector_index:
     - CRE-0011
     - CRE-VEC-0001
     primary_source: LAC RG 10 / 2019 Poundmaker Exoneration (PENDING_PRIMARY_SOURCE)
-    corroborating_sources: turtle-island-ca-nunavut-inuit-master-litigation
+    corroborating_sources: turtle-island-ca-nu-nunavut-inuit-master-litigation
     source_families:
     - government_archive
     - research_lead

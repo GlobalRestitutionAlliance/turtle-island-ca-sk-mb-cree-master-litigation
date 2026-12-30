@@ -1,13 +1,13 @@
 slug: turtle-island-ca-sk-mb-cree-master-litigation
-repo_path: W:/Legal/US_TURTLE_ISLAND_NATIVES/turtle-island-ca-sk-mb-cree-master-litigation
+repo_path: .
 offender_iso2: CA
 offending_nation: Canada (Crown in Right of Canada) & Crowns in Right of SK, MB & AB
 affected_people: nêhiyawak (Plains Cree, Woods Cree & Swampy/Omushkego Cree Nations — SK/MB/AB)
-sister_primary_repo: turtle-island-ca-nunavut-inuit-master-litigation
+sister_primary_repo: turtle-island-ca-nu-nunavut-inuit-master-litigation
 sister_cross_refs:
 - turtle-island-ca-ab-sk-first-nations-master-litigation
 - turtle-island-ca-mb-first-nations-master-litigation
-- turtle-island-ca-prairies-metis-master-litigation
+- turtle-island-ca-ab-sk-mb-prairies-metis-master-litigation
 modern_anchor_label: Bill C-39 (S.C. 2026, c. 36) & 2026 Hydro/Uranium/Churchill/Trunkline Corridors
 origin_anchor_label: 1670 HBC Royal Charter & 1690-1692 Henry Kelsey
 vein_filename: Retroactive_Vein_Bill_C39_to_Cree_First_Colonization.md

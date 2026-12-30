@@ -71,7 +71,7 @@ vector_index:
     - CRE-VEC-0001
     - CRE-VEC-0002
     primary_source: parl.ca / laws-lois.justice.gc.ca — S.C. 2026, c. 36 (local vault)
-    corroborating_sources: turtle-island-ca-nunavut-inuit-master-litigation
+    corroborating_sources: turtle-island-ca-nu-nunavut-inuit-master-litigation
     source_families:
     - government_archive
     - research_lead
@@ -137,7 +137,7 @@ vector_index:
     - CRE-0004
     - CRE-0010
     primary_source: S.C. 2026, c. 36 Part 1; House CC39 briefs (local vault)
-    corroborating_sources: turtle-island-ca-nunavut-inuit-master-litigation
+    corroborating_sources: turtle-island-ca-nu-nunavut-inuit-master-litigation
     source_families:
     - government_archive
     - research_lead
@@ -201,7 +201,7 @@ vector_index:
     - CRE-0002
     - CRE-0004
     primary_source: S.C. 2026, c. 36 Parts 2–3; RAC CC39 brief (local vault)
-    corroborating_sources: turtle-island-ca-nunavut-inuit-master-litigation
+    corroborating_sources: turtle-island-ca-nu-nunavut-inuit-master-litigation
     source_families:
     - government_archive
     - research_lead
@@ -256,7 +256,7 @@ vector_index:
     - CRE-0005
     - CRE-0006
     primary_source: parl.ca — S.C. 2025, c. 2 (local vault)
-    corroborating_sources: turtle-island-ca-nunavut-inuit-master-litigation
+    corroborating_sources: turtle-island-ca-nu-nunavut-inuit-master-litigation
     source_families:
     - government_archive
     - research_lead
@@ -313,7 +313,7 @@ vector_index:
     - CRE-0006
     - CRE-VEC-0002
     primary_source: S.C. 2021, c. 14 (local vault); CC39 briefs
-    corroborating_sources: turtle-island-ca-nunavut-inuit-master-litigation
+    corroborating_sources: turtle-island-ca-nu-nunavut-inuit-master-litigation
     source_families:
     - government_archive
     - research_lead

@@ -1,0 +1,62 @@
+vector_index:
+  campaign: turtle-island-ca-sk-mb-cree-master-litigation
+  engine: retroactive_vein_strata_engine v1.0.0
+  stratum: S4_TREATY_LINEAGE
+  total_vectors: 1
+  last_updated: '2026-12-30T07:46:59.545049+00:00'
+  vectors:
+  - vector_id: CRE-VEC-0001
+    vector_name: Treaty framework era (Treaties 1-11 lineage — verify numbering)
+    historical_date: 1871-1906
+    year_start: 1871
+    year_end: 1906
+    era: S4_TREATY_LINEAGE
+    category: Numbered Treaties Anchor
+    significance: CRITICAL
+    stratum: S4_TREATY_LINEAGE
+    sector: CA_Strata
+    description: Preserved existing skeleton vector. Cree Nations are primary signatories across Treaties 1 (1871),
+      4 (1874), 5 (1875/1908), 6 (1876 — Medicine Chest & famine clause), 8 (1899), 9 (1905-06/1929-30), and 10
+      (1906) — with recurring breaches around land entitlement, annuities, hunting/fishing, and NRTA 1930.
+    actors_and_roles:
+    - name: nêhiyawak / Cree Nations (Treaties 1,4,5,6,8,9,10)
+      category: FIRST_NATION
+      role: Sovereign treaty nations
+      interest: Enforce sacred written & oral treaty terms
+    follow_the_money: Trillions in oil, gas, uranium, hydro & timber generated across Cree treaty territory vs.
+      nominal annuities ($5/person).
+    motive_and_quid_pro_quo: Secure peaceful passage for rail, settlement & extraction amid 1870s bison collapse.
+    beneficiaries_and_losers:
+      winners:
+      - Canada, AB, SK, MB, ON
+      - Extractive corporations
+      losers:
+      - Plains, Woods & Swampy Cree Nations
+      successors: []
+    timeline_links:
+      antecedents:
+      - 1670 HBC Royal Charter & 1690-1692 Henry Kelsey
+      aftermath:
+      - Bill C-39 (S.C. 2026, c. 36) & 2026 Hydro/Uranium/Churchill/Trunkline Corridors
+      modern_successors:
+      - Ongoing data-gathering & counsel-review draft
+    linked_vectors:
+    - CRE-0001
+    - CRE-0008
+    - CRE-0010
+    - CRE-0011
+    - CRE-0012
+    - CRE-0013
+    primary_source: Mikisew Cree, Onion Lake Cree & AMC CC39 briefs (local vault)
+    corroborating_sources: turtle-island-ca-nunavut-inuit-master-litigation
+    source_families:
+    - government_archive
+    - research_lead
+    citation: Treaty framework era (Treaties 1-11 lineage — verify numbering) (PENDING_PRIMARY_SOURCE)
+    evidence_hook: Data-gathering & counsel-review draft lead (not verified, not adjudicated).
+    source_artifact_id: BRIEF_MIKISEW_CREE;BRIEF_ONION_LAKE_CREE;BRIEF_AMC
+    sha256_hash: 0bad208359802ff30f7d302abb1ce5da8a20c83b72fd26768afe833500bd8dd7
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    traceability_tier: 2
+    hardened_date: '2026-12-30'
+    vein_node: true

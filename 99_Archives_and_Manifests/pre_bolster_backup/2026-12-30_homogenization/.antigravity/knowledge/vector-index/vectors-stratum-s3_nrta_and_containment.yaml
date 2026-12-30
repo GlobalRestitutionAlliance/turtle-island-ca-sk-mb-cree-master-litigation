@@ -1,0 +1,106 @@
+vector_index:
+  campaign: turtle-island-ca-sk-mb-cree-master-litigation
+  engine: retroactive_vein_strata_engine v1.0.0
+  stratum: S3_NRTA_AND_CONTAINMENT
+  total_vectors: 2
+  last_updated: '2026-12-30T07:46:59.545049+00:00'
+  vectors:
+  - vector_id: CRE-0011
+    vector_name: 1930 Natural Resources Transfer Agreements (SK/MB/AB)
+    historical_date: '1930'
+    year_start: 1930
+    year_end: 1930
+    era: S3_NRTA_AND_CONTAINMENT
+    category: Constitutional Transfer
+    significance: CRITICAL
+    stratum: S3_NRTA_AND_CONTAINMENT
+    sector: CA_Strata
+    description: Transferred land/resources to prairie provinces without Cree consent, enabling unilateral provincial
+      hydro, mining & oil-sands licensing.
+    actors_and_roles:
+    - name: Canada & SK/MB/AB
+      category: STATE
+      role: Transferring Crowns
+      interest: Provincial royalty capture
+    follow_the_money: Provincial subsoil royalties substituted for Treaty resource-sharing.
+    motive_and_quid_pro_quo: Equalize prairie provinces' fiscal base off Treaty lands.
+    beneficiaries_and_losers:
+      winners:
+      - SK/MB/AB provincial treasuries
+      losers:
+      - Treaty 1, 4, 5, 6, 8 & 10 Cree nations
+      successors: []
+    timeline_links:
+      antecedents:
+      - 1670 HBC Royal Charter & 1690-1692 Henry Kelsey
+      aftermath:
+      - Bill C-39 (S.C. 2026, c. 36) & 2026 Hydro/Uranium/Churchill/Trunkline Corridors
+      modern_successors:
+      - Ongoing data-gathering & counsel-review draft
+    linked_vectors:
+    - CRE-0010
+    - CRE-0012
+    - CRE-VEC-0001
+    primary_source: Constitution Act, 1930 (cross-ref prairies-metis ledger)
+    corroborating_sources: turtle-island-ca-nunavut-inuit-master-litigation
+    source_families:
+    - government_archive
+    - research_lead
+    citation: 1930 Natural Resources Transfer Agreements (SK/MB/AB) (PENDING_PRIMARY_SOURCE)
+    evidence_hook: Data-gathering & counsel-review draft lead (not verified, not adjudicated).
+    source_artifact_id: null
+    sha256_hash: null
+    status: PENDING_PRIMARY_SOURCE
+    traceability_tier: 2
+    hardened_date: '2026-12-30'
+    vein_node: true
+  - vector_id: CRE-0012
+    vector_name: 1885 Battleford Hangings (8 Warriors), Pass System & Peasant Farm Policy
+    historical_date: 1885-1951
+    year_start: 1885
+    year_end: 1951
+    era: S3_NRTA_AND_CONTAINMENT
+    category: State Violence & Containment
+    significance: CRITICAL
+    stratum: S3_NRTA_AND_CONTAINMENT
+    sector: CA_Strata
+    description: 'Canada''s largest mass hanging (Nov. 27, 1885, Battleford: 8 Cree & Assiniboine men, forced spectatorship
+      of residential-school children), coupled with Chiefs Big Bear (Mistahimaskwa) & Poundmaker (Pîhtokahanapiwiyin)
+      imprisonments (Poundmaker posthumously exonerated 2019), Pass System & farming restrictions.'
+    actors_and_roles:
+    - name: Dominion of Canada / Sir John A. Macdonald / Hayter Reed
+      category: STATE
+      role: Prosecuting & containment state
+      interest: Deter resistance & break Cree Confederacy
+    follow_the_money: Suppression cleared prairie agricultural/rail lands at fraction of market value.
+    motive_and_quid_pro_quo: Terrify Treaty nations into submission post-1885.
+    beneficiaries_and_losers:
+      winners:
+      - Settler agricultural expansion & CPR
+      losers:
+      - Plains Cree & Assiniboine nations
+      successors: []
+    timeline_links:
+      antecedents:
+      - 1670 HBC Royal Charter & 1690-1692 Henry Kelsey
+      aftermath:
+      - Bill C-39 (S.C. 2026, c. 36) & 2026 Hydro/Uranium/Churchill/Trunkline Corridors
+      modern_successors:
+      - Ongoing data-gathering & counsel-review draft
+    linked_vectors:
+    - CRE-0008
+    - CRE-0011
+    - CRE-VEC-0001
+    primary_source: LAC RG 10 / 2019 Poundmaker Exoneration (PENDING_PRIMARY_SOURCE)
+    corroborating_sources: turtle-island-ca-nunavut-inuit-master-litigation
+    source_families:
+    - government_archive
+    - research_lead
+    citation: 1885 Battleford Hangings (8 Warriors), Pass System & Peasant Farm Policy (PENDING_PRIMARY_SOURCE)
+    evidence_hook: Data-gathering & counsel-review draft lead (not verified, not adjudicated).
+    source_artifact_id: null
+    sha256_hash: null
+    status: PENDING_PRIMARY_SOURCE
+    traceability_tier: 2
+    hardened_date: '2026-12-30'
+    vein_node: true
