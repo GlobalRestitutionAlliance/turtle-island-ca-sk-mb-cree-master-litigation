@@ -1,8 +1,23 @@
-# Skill registry — ACTIVE_SCAFFOLD entries only.
 campaign: turtle-island-ca-sk-mb-cree-master-litigation
-generated_at: 2026-12-28T21:22:56Z
+total_skills: 10
 skills:
-  - id: "forum-compliance-monitoring"
-    status: ACTIVE_SCAFFOLD
-  - id: "source-retrieval-and-custody-protocol"
-    status: ACTIVE_SCAFFOLD
+- id: retroactive-vein-construction
+  status: ACTIVE_SCAFFOLD
+- id: strata-horizontal-branching
+  status: ACTIVE_SCAFFOLD
+- id: follow-the-money-interlock
+  status: ACTIVE_SCAFFOLD
+- id: sha256-custody-hashing
+  status: ACTIVE_SCAFFOLD
+- id: honest-gap-tracking
+  status: ACTIVE_SCAFFOLD
+- id: cc39-brief-intake
+  status: ACTIVE_SCAFFOLD
+- id: section-35-draft-scaffolding
+  status: ACTIVE_SCAFFOLD
+- id: undrip-fpic-mapping
+  status: ACTIVE_SCAFFOLD
+- id: cumulative-effects-framing
+  status: ACTIVE_SCAFFOLD
+- id: international-tribunal-outline
+  status: ACTIVE_SCAFFOLD

@@ -1,0 +1,13 @@
+{
+  "key": "CC39_REPORT_1_HTML",
+  "filename": "CC39_REPORT_1_HTML.html",
+  "origin": "LOCAL_COPY_FROM_PRAIRIES_METIS_LEDGER",
+  "origin_file": "MET-GAP-052_CC39_House_Committee_Report1_Bill_C39.html",
+  "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/CC39/report-1",
+  "sha256": "bd34571976a2dc5e12f9d1ba68dd8a984306b6b29f0418cd6204f58f5cefabf6",
+  "bytes": 105350,
+  "status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "captured_at": "2026-12-30T07:45:28.720755+00:00",
+  "vault_indexed_at": "2026-12-30T07:45:28.720755+00:00",
+  "repo_ledger_path": "03_Evidentiary_Exhibits/Immutable_Ledger/CC39_REPORT_1_HTML.html"
+}

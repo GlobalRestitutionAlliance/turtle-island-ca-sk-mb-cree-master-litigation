@@ -1,0 +1,59 @@
+vector_index:
+  campaign: turtle-island-ca-sk-mb-cree-master-litigation
+  engine: retroactive_vein_strata_engine v1.0.0
+  stratum: S2_HYDRO_AND_EXTRACTION
+  total_vectors: 1
+  last_updated: '2026-12-30T07:46:59.545049+00:00'
+  vectors:
+  - vector_id: CRE-0010
+    vector_name: Cumulative Industrial Corridor Pressure — Hydro (MB), Oil Sands (AB), Uranium (SK)
+    historical_date: 1967-2026
+    year_start: 1967
+    year_end: 2026
+    era: S2_HYDRO_AND_EXTRACTION
+    category: Multi-Province Industrialization
+    significance: CRITICAL
+    stratum: S2_HYDRO_AND_EXTRACTION
+    sector: CA_Strata
+    description: Across AB/SK/MB, Cree homelands simultaneously absorb Churchill/Nelson hydro flooding, Athabasca
+      bitumen/tailings, northern SK uranium mining, and Hudson Bay/prairie rail — the textbook case of cumulative
+      effects marginalized by Bill C-39's project-by-project 1-year window.
+    actors_and_roles:
+    - name: Manitoba Hydro / Oil Sands / Uranium Miners
+      category: CORPORATION
+      role: Multi-sector operators
+      interest: Fragmented project-by-project approvals
+    follow_the_money: Combined extraction value vastly dwarfs community-remediation & infrastructure investments.
+    motive_and_quid_pro_quo: Keep cumulative effects outside narrow single-project reviews.
+    beneficiaries_and_losers:
+      winners:
+      - Energy/hydro/mining industries
+      losers:
+      - Plains, Woods & Swampy Cree Nations
+      successors: []
+    timeline_links:
+      antecedents:
+      - 1670 HBC Royal Charter & 1690-1692 Henry Kelsey
+      aftermath:
+      - Bill C-39 (S.C. 2026, c. 36) & 2026 Hydro/Uranium/Churchill/Trunkline Corridors
+      modern_successors:
+      - Ongoing data-gathering & counsel-review draft
+    linked_vectors:
+    - CRE-0001
+    - CRE-0002
+    - CRE-0011
+    - CRE-VEC-0001
+    - CRE-VEC-0002
+    primary_source: Mikisew Cree & Onion Lake CC39 briefs (local vault)
+    corroborating_sources: turtle-island-ca-nunavut-inuit-master-litigation
+    source_families:
+    - government_archive
+    - research_lead
+    citation: Cumulative Industrial Corridor Pressure — Hydro (MB), Oil Sands (AB), Uranium (SK) (PENDING_PRIMARY_SOURCE)
+    evidence_hook: Data-gathering & counsel-review draft lead (not verified, not adjudicated).
+    source_artifact_id: BRIEF_MIKISEW_CREE;BRIEF_ONION_LAKE_CREE;BRIEF_FHQTC
+    sha256_hash: 0bad208359802ff30f7d302abb1ce5da8a20c83b72fd26768afe833500bd8dd7
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    traceability_tier: 2
+    hardened_date: '2026-12-30'
+    vein_node: true

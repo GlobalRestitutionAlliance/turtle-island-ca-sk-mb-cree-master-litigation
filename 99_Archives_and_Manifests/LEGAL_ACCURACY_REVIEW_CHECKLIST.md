@@ -1,16 +1,10 @@
-# LEGAL ACCURACY REVIEW CHECKLIST — Cree (Plains & Woods) — Canada (Saskatchewan/Manitoba)
+# Phase H Legal Accuracy Review Checklist — turtle-island-ca-sk-mb-cree-master-litigation
 
-**Phase H (human-required). Nothing in this repository is filing-ready or externally
-legally reliable until this checklist is completed and signed by qualified counsel.**
+**Status:** `PENDING_QUALIFIED_COUNSEL_REVIEW` (0 items signed off)
 
-- [ ] Jurisdiction & standing analysis per intended forum (verified, not assumed)
-- [ ] Sovereign/official immunity and act-of-state defense mapping
-- [ ] Limitations/prescription analysis (including continuing-wrong doctrines where applicable)
-- [ ] Causation and damages methodology review (no unquantified amounts asserted publicly)
-- [ ] Forum-compliance review (venue, service, pre-action protocols)
-- [ ] Defamation/accuracy review of every factual assertion (primary-source or marked pending)
-- [ ] Evidence authentication workflow review (chain of custody; 28 U.S.C. § 1733-type regimes where applicable)
-- [ ] Community consultation & claimant-representation review (self-determination sensitivity)
-- [ ] Counsel sign-off (name, date, scope): ______________________
-
-Status: **NOT STARTED**
+- [ ] Verify Bill C-39 (`S.C. 2026, c. 36`) statutory section numbers against official Canada Gazette / Justice Laws text.
+- [ ] Verify standing, proper Crown/provincial/corporate defendants, and limitation periods.
+- [ ] Verify all court citations, docket numbers, and treaty texts against certified/official copies.
+- [ ] Validate damages/accounting methodology (`UNQUANTIFIED` until qualified expert report).
+- [ ] Assess defamation/accuracy risks on every corporate/actor attribution.
+- [ ] Confirm community governance mandate & confidentiality/Elder-protocol consent.

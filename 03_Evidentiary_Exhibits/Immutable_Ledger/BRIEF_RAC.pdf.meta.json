@@ -1,0 +1,13 @@
+{
+  "key": "BRIEF_RAC",
+  "filename": "BRIEF_RAC.pdf",
+  "origin": "LOCAL_COPY_FROM_PRAIRIES_METIS_LEDGER",
+  "origin_file": "MET-GAP-088_CC39_Brief_Railway_Association_of_Canada.pdf",
+  "url": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14313658/br-external/RailwayAssociationOfCanada-e.pdf",
+  "sha256": "d0960fcd9113510dbb3fe56272dddc6c7d1b10ac7c904e06902220e00415b1cd",
+  "bytes": 680382,
+  "status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "captured_at": "2026-12-30T07:45:28.733760+00:00",
+  "vault_indexed_at": "2026-12-30T07:45:28.733760+00:00",
+  "repo_ledger_path": "03_Evidentiary_Exhibits/Immutable_Ledger/BRIEF_RAC.pdf"
+}

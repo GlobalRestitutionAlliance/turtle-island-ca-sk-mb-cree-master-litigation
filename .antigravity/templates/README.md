@@ -1,6 +1,3 @@
-# .antigravity/templates — SCAFFOLD
+# Templates — turtle-island-ca-sk-mb-cree-master-litigation
 
-Document templates.
-
-Registry files will be populated in Phase D (depth expansion) under review gates.
-No agent/skill/vector entries are asserted until then.
+Reusable campaign template: `W:/Legal/.opencode/campaign_profile.template.yaml`.

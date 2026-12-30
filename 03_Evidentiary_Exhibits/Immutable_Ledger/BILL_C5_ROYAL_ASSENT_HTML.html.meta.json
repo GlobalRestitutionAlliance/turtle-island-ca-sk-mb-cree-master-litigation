@@ -1,0 +1,13 @@
+{
+  "key": "BILL_C5_ROYAL_ASSENT_HTML",
+  "filename": "BILL_C5_ROYAL_ASSENT_HTML.html",
+  "origin": "LOCAL_COPY_FROM_PRAIRIES_METIS_LEDGER",
+  "origin_file": "MET-ALT-003_bill_c_5_45_1_royal_assent_full_text_one_can.html",
+  "url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-5/royal-assent",
+  "sha256": "d57e47fe8a05a8f0831f89efa72b912e9fd0f808a2395aaee18cab404bb5c591",
+  "bytes": 221856,
+  "status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "captured_at": "2026-12-30T05:55:44Z",
+  "vault_indexed_at": "2026-12-30T07:45:28.713755+00:00",
+  "repo_ledger_path": "03_Evidentiary_Exhibits/Immutable_Ledger/BILL_C5_ROYAL_ASSENT_HTML.html"
+}

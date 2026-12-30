@@ -1,0 +1,3 @@
+vector_id,vein_node,year_start,year_end,vector_name,category,significance,status,actors_count,follow_the_money,linked_vectors
+CRE-0012,True,1885,1951,"1885 Battleford Hangings (8 Warriors), Pass System & Peasant Farm Policy",State Violence & Containment,CRITICAL,PENDING_PRIMARY_SOURCE,1,Suppression cleared prairie agricultural/rail lands at fraction of market value.,CRE-0008;CRE-0011;CRE-VEC-0001
+CRE-0011,True,1930,1930,1930 Natural Resources Transfer Agreements (SK/MB/AB),Constitutional Transfer,CRITICAL,PENDING_PRIMARY_SOURCE,1,Provincial subsoil royalties substituted for Treaty resource-sharing.,CRE-0010;CRE-0012;CRE-VEC-0001

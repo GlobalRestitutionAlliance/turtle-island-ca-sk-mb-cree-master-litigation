@@ -1,0 +1,2 @@
+vector_id,vein_node,year_start,year_end,vector_name,category,significance,status,actors_count,follow_the_money,linked_vectors
+CRE-0009,True,1452,1763,"Royal Proclamation of 1763, Treaty of Utrecht (1713) & Doctrine of Discovery Papal Bulls (1452–1493)",Imperial Legal Foundation,CRITICAL,PUBLIC_CAPTURE_UNAUTHENTICATED,2,"Crown monopoly on land cession allowed purchase at nominal sums and resale to settlers, land companies, and railway syndicates at vast markups.",CRE-0008;CRE-0013

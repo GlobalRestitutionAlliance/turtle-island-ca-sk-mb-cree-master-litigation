@@ -1,0 +1,13 @@
+{
+  "key": "BRIEF_MAC",
+  "filename": "BRIEF_MAC.pdf",
+  "origin": "LOCAL_COPY_FROM_PRAIRIES_METIS_LEDGER",
+  "origin_file": "MET-GAP-089_CC39_Brief_Mining_Association_of_Canada.pdf",
+  "url": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14324715/br-external/MiningAssociationOfCanada-e.pdf",
+  "sha256": "8193864b7e2abae43aa4a28d2986466c22cc5555017650600fbd502101cca0bd",
+  "bytes": 257027,
+  "status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "captured_at": "2026-12-30T07:45:28.734759+00:00",
+  "vault_indexed_at": "2026-12-30T07:45:28.734759+00:00",
+  "repo_ledger_path": "03_Evidentiary_Exhibits/Immutable_Ledger/BRIEF_MAC.pdf"
+}

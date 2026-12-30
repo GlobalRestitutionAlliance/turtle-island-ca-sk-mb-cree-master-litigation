@@ -1,0 +1,13 @@
+{
+  "key": "BILL_C38_2012_HTML",
+  "filename": "BILL_C38_2012_HTML.html",
+  "origin": "LOCAL_COPY_FROM_PRAIRIES_METIS_LEDGER",
+  "origin_file": "MET-ALT-007_bill_c_38_41_1_royal_assent_full_text_jobs_g.html",
+  "url": "https://www.parl.ca/DocumentViewer/en/41-1/bill/C-38/royal-assent",
+  "sha256": "182190842e7191a284955d05735de01b2f87152969ae555affb6a80e7141d53a",
+  "bytes": 86777,
+  "status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "captured_at": "2026-12-30T05:55:45Z",
+  "vault_indexed_at": "2026-12-30T07:45:28.715755+00:00",
+  "repo_ledger_path": "03_Evidentiary_Exhibits/Immutable_Ledger/BILL_C38_2012_HTML.html"
+}

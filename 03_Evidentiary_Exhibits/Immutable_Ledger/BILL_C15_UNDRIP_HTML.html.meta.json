@@ -1,0 +1,13 @@
+{
+  "key": "BILL_C15_UNDRIP_HTML",
+  "filename": "BILL_C15_UNDRIP_HTML.html",
+  "origin": "LOCAL_COPY_FROM_PRAIRIES_METIS_LEDGER",
+  "origin_file": "MET-ALT-006_bill_c_15_43_2_royal_assent_full_text_undrip.html",
+  "url": "https://www.parl.ca/DocumentViewer/en/43-2/bill/C-15/royal-assent",
+  "sha256": "612ddbde699159eebdb92de1f27b2933e29351ed9807a7c4cfd4b1f3c1baf88e",
+  "bytes": 128835,
+  "status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "captured_at": "2026-12-30T05:55:45Z",
+  "vault_indexed_at": "2026-12-30T07:45:28.714754+00:00",
+  "repo_ledger_path": "03_Evidentiary_Exhibits/Immutable_Ledger/BILL_C15_UNDRIP_HTML.html"
+}

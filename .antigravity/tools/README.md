@@ -1,6 +1,3 @@
-# .antigravity/tools — SCAFFOLD
+# Tools — turtle-island-ca-sk-mb-cree-master-litigation
 
-Open-source legal tooling integrations.
-
-Registry files will be populated in Phase D (depth expansion) under review gates.
-No agent/skill/vector entries are asserted until then.
+Built with `W:/Legal/.opencode/retroactive_vein_strata_engine.py` + `bootstrap_and_expand_ca_repos.py`.

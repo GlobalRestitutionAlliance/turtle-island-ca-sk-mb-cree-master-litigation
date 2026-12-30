@@ -1,0 +1,13 @@
+{
+  "key": "BRIEF_ONION_LAKE_CREE",
+  "filename": "BRIEF_ONION_LAKE_CREE.pdf",
+  "origin": "LOCAL_COPY_FROM_PRAIRIES_METIS_LEDGER",
+  "origin_file": "MET-GAP-078_CC39_Brief_Onion_Lake_Cree_Nation.pdf",
+  "url": "https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14324778/br-external/OnionLakeCreeNation-e.pdf",
+  "sha256": "d36dc13ce837cdac5b1c91860681da8b30dc47bc28e4fd0c800ef26fda2a6e79",
+  "bytes": 358486,
+  "status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "captured_at": "2026-12-30T07:45:28.725755+00:00",
+  "vault_indexed_at": "2026-12-30T07:45:28.725755+00:00",
+  "repo_ledger_path": "03_Evidentiary_Exhibits/Immutable_Ledger/BRIEF_ONION_LAKE_CREE.pdf"
+}

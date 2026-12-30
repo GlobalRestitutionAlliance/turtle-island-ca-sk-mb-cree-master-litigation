@@ -1,6 +1,3 @@
-# .antigravity/datasets — SCAFFOLD
+# Datasets — turtle-island-ca-sk-mb-cree-master-litigation
 
-Archival datasets & primary source registers.
-
-Registry files will be populated in Phase D (depth expansion) under review gates.
-No agent/skill/vector entries are asserted until then.
+Campaign profile: `.antigravity/campaign_profile.yaml`. Cross-ref shared vault: `../_SHARED_CA_BILL_C39_VAULT/`.

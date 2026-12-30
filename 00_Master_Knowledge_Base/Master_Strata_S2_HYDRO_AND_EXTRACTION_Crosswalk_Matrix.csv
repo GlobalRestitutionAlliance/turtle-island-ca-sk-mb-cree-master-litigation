@@ -1,0 +1,2 @@
+vector_id,vein_node,year_start,year_end,vector_name,category,significance,status,actors_count,follow_the_money,linked_vectors
+CRE-0010,True,1967,2026,"Cumulative Industrial Corridor Pressure — Hydro (MB), Oil Sands (AB), Uranium (SK)",Multi-Province Industrialization,CRITICAL,PUBLIC_CAPTURE_UNAUTHENTICATED,1,Combined extraction value vastly dwarfs community-remediation & infrastructure investments.,CRE-0001;CRE-0002;CRE-0011;CRE-VEC-0001;CRE-VEC-0002

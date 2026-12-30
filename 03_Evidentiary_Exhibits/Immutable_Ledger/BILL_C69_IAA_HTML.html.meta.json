@@ -1,0 +1,13 @@
+{
+  "key": "BILL_C69_IAA_HTML",
+  "filename": "BILL_C69_IAA_HTML.html",
+  "origin": "LOCAL_COPY_FROM_PRAIRIES_METIS_LEDGER",
+  "origin_file": "MET-ALT-008_bill_c_69_42_1_royal_assent_full_text_impact.html",
+  "url": "https://www.parl.ca/DocumentViewer/en/42-1/bill/C-69/royal-assent",
+  "sha256": "8a7ac283035810b9f3820072e6b289122f3a89966d44f1cfe9253a181275a907",
+  "bytes": 2861508,
+  "status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "captured_at": "2026-12-30T05:55:46Z",
+  "vault_indexed_at": "2026-12-30T07:45:28.718755+00:00",
+  "repo_ledger_path": "03_Evidentiary_Exhibits/Immutable_Ledger/BILL_C69_IAA_HTML.html"
+}

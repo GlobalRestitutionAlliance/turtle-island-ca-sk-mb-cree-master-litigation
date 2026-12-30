@@ -1,6 +1,3 @@
-# .antigravity/workflows — SCAFFOLD
+# Workflows — turtle-island-ca-sk-mb-cree-master-litigation
 
-Procedural workflow pipeline definitions.
-
-Registry files will be populated in Phase D (depth expansion) under review gates.
-No agent/skill/vector entries are asserted until then.
+Run `pwsh -File W:/Legal/.opencode/Run-RetroactiveStrataEngine.ps1 -ProfilePath .antigravity/campaign_profile.yaml`.

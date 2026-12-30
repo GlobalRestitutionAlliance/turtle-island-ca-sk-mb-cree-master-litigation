@@ -1,0 +1,16 @@
+campaign: turtle-island-ca-sk-mb-cree-master-litigation
+offending_nation: Canada (Crown in Right of Canada) & Crowns in Right of SK, MB &
+  AB
+offending_iso2: CA
+victim_polity: nêhiyawak (Plains Cree, Woods Cree & Swampy/Omushkego Cree Nations
+  — SK/MB/AB)
+modern_anchor: Bill C-39 (S.C. 2026, c. 36) & 2026 Hydro/Uranium/Churchill/Trunkline
+  Corridors
+origin_anchor: 1670 HBC Royal Charter & 1690-1692 Henry Kelsey
+total_vectors: 15
+vein_nodes: 9
+total_strata: 9
+total_actors: 24
+total_edges: 30
+status: PHASE_D_E_LOCAL_ONLY_NOT_ON_GITHUB
+engine: 1.0.0

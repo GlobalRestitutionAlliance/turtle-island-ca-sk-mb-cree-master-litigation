@@ -1,0 +1,13 @@
+{
+  "key": "DEED_OF_SURRENDER_1869",
+  "filename": "DEED_OF_SURRENDER_1869.html",
+  "origin": "LOCAL_COPY_FROM_PRAIRIES_METIS_LEDGER",
+  "origin_file": "MET-GAP-057_Deed_of_Surrender_1869_ScheduleC_Justice.html",
+  "url": "https://www.justice.gc.ca/eng/rp-pr/csj-sjc/constitution/lawreg-loireg/p1t32.html",
+  "sha256": "e1e0c94db995fe635298004276822b72bbacf686d2e06380c264c161509d0502",
+  "bytes": 18118,
+  "status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "captured_at": "2026-12-30T07:45:28.720755+00:00",
+  "vault_indexed_at": "2026-12-30T07:45:28.720755+00:00",
+  "repo_ledger_path": "03_Evidentiary_Exhibits/Immutable_Ledger/DEED_OF_SURRENDER_1869.html"
+}

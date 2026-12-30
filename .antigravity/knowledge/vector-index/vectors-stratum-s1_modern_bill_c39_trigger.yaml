@@ -1,0 +1,327 @@
+vector_index:
+  campaign: turtle-island-ca-sk-mb-cree-master-litigation
+  engine: retroactive_vein_strata_engine v1.0.0
+  stratum: S1_MODERN_BILL_C39_TRIGGER
+  total_vectors: 5
+  last_updated: '2026-12-30T07:46:59.545049+00:00'
+  vectors:
+  - vector_id: CRE-0001
+    vector_name: Bill C-39 (Building Canada Strong Act, S.C. 2026, c. 36) — Royal Assent Dec. 16, 2026
+    historical_date: '2026'
+    year_start: 2026
+    year_end: 2026
+    era: S1_MODERN_BILL_C39_TRIGGER
+    category: Federal Omnibus Statute
+    significance: CRITICAL
+    stratum: S1_MODERN_BILL_C39_TRIGGER
+    sector: CA_Strata
+    description: Omnibus legislation introduced Sept. 21, 2026 (45th Parl., 1st Sess.) and receiving Royal Assent
+      Dec. 16, 2026 (S.C. 2026, c. 36). Imposes a targeted one-year federal decision timeline, 'Regions of National
+      Interest' designation powers, consolidated single decision statements, early-works pathways, transport/port
+      amendments (Part 2), and expanded Canada Labour Code s. 107 powers (Part 3). Direct trigger across Treaties
+      1, 4, 5, 6, 8 & 10 Cree homelands; energy trunklines, uranium, hydro diversions & Hudson Bay Railway/Port.
+    actors_and_roles:
+    - &id001
+      name: Crown in Right of Canada
+      category: STATE
+      role: Federal sovereign & Bill C-39 enactor
+      interest: Accelerate major projects, trade corridors, export revenues, and Crown regulatory authority
+    - &id002
+      name: Parliament of Canada (45th Parl., 1st Sess.)
+      category: LEGISLATURE
+      role: Enacted S.C. 2026, c. 36 & S.C. 2025, c. 2
+      interest: Fast-tracked economic & supply-chain omnibus legislation
+    - &id003
+      name: Assembly of First Nations (AFN)
+      category: INDIGENOUS_ORG
+      role: National First Nations political body (CC39 brief filer)
+      interest: Protect s. 35, Treaty rights, UNDRIP/FPIC, and halt unconsented fast-tracking
+    - name: Prime Minister Mark Carney / Federal Cabinet
+      category: EXECUTIVE
+      role: Sponsoring government & OIC designating authority
+      interest: One-year project approvals and national trade-corridor acceleration
+    follow_the_money: Accelerates capital deployment into mines, pipelines, transmission, hydro, nuclear, rail,
+      and port assets; shifts technical/legal review & cumulative-effects costs onto Indigenous communities.
+    motive_and_quid_pro_quo: Eliminate multi-year federal review timelines framed as economic drag while centralizing
+      Crown approval authority.
+    beneficiaries_and_losers:
+      winners:
+      - Federal Treasury
+      - Resource/infrastructure proponents
+      - Export logistics operators
+      losers:
+      - nêhiyawak (Plains Cree, Woods Cree & Swampy/Omushkego Cree Nations — SK/MB/AB)
+      - Downstream watersheds & harvesting economies
+      successors: []
+    timeline_links:
+      antecedents:
+      - 1670 HBC Royal Charter & 1690-1692 Henry Kelsey
+      aftermath:
+      - Bill C-39 (S.C. 2026, c. 36) & 2026 Hydro/Uranium/Churchill/Trunkline Corridors
+      modern_successors:
+      - Ongoing data-gathering & counsel-review draft
+    linked_vectors:
+    - CRE-0002
+    - CRE-0003
+    - CRE-0004
+    - CRE-0005
+    - CRE-0006
+    - CRE-0007
+    - CRE-0010
+    - CRE-VEC-0001
+    - CRE-VEC-0002
+    primary_source: parl.ca / laws-lois.justice.gc.ca — S.C. 2026, c. 36 (local vault)
+    corroborating_sources: turtle-island-ca-nunavut-inuit-master-litigation
+    source_families:
+    - government_archive
+    - research_lead
+    citation: Building Canada Strong Act, S.C. 2026, c. 36 (Bill C-39, 45th Parl., 1st Sess., Royal Assent Dec.
+      16, 2026)
+    evidence_hook: Statutory text anchor for Federal Court judicial review, s. 35 duty-to-consult & UNDRIP Act inconsistency
+      analysis.
+    source_artifact_id: BILL_C39_SUMMARY_HTML;BILL_C39_ROYAL_ASSENT_HTML;CC39_REPORT_1_HTML;BRIEF_AFN;BRIEF_MIKISEW_CREE;BRIEF_ONION_LAKE_CREE;BRIEF_AMC;BRIEF_FHQTC;BRIEF_CARRY_THE_KETTLE
+    sha256_hash: 3e04c33259dc5f32d0933107c6f8a7808695b47e81c97d374e2cadeb7b684d9b
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    traceability_tier: 2
+    hardened_date: '2026-12-30'
+    vein_node: true
+  - vector_id: CRE-0002
+    vector_name: Bill C-39 Part 1 — 'Regions of National Interest', 1-Year Timeline & Early Authorizations
+    historical_date: '2026'
+    year_start: 2026
+    year_end: 2026
+    era: S1_MODERN_BILL_C39_TRIGGER
+    category: Statutory Mechanism
+    significance: CRITICAL
+    stratum: S1_MODERN_BILL_C39_TRIGGER
+    sector: CA_Strata
+    description: Amends the Impact Assessment Act, Canadian Energy Regulator Act, Canadian Navigable Waters Act,
+      CEPA, Species at Risk Act, and Fisheries Act to enable regional pre-approvals, a 365-day federal review window,
+      and single-statement consolidated permits across Treaties 1, 4, 5, 6, 8 & 10 Cree homelands; energy trunklines,
+      uranium, hydro diversions & Hudson Bay Railway/Port.
+    actors_and_roles:
+    - name: Impact Assessment Agency of Canada (IAAC)
+      category: AGENCY
+      role: Federal review administrator
+      interest: Hit statutory 1-year timeline
+    - name: Major Projects Office / Crown Consultation Hub
+      category: AGENCY
+      role: Centralized coordination body
+      interest: Bundle permits & consultation inside single decision window
+    - name: Indigenous Centre for Cumulative Effects / Technical Units
+      category: INDIGENOUS_ORG
+      role: Cumulative effects scrutiny
+      interest: Prevent sacrifice-zone approvals
+    follow_the_money: Reduces proponent carrying/financing costs while compressing community technical, ecological,
+      and traditional-knowledge review capacity.
+    motive_and_quid_pro_quo: Convert discretionary environmental and Indigenous checkpoints into predictable executive
+      schedules.
+    beneficiaries_and_losers:
+      winners:
+      - Proponents & lenders
+      - Federal permitting bureaucracy
+      losers:
+      - nêhiyawak (Plains Cree, Woods Cree & Swampy/Omushkego Cree Nations — SK/MB/AB)
+      - Local ecosystems & species at risk
+      successors: []
+    timeline_links:
+      antecedents:
+      - 1670 HBC Royal Charter & 1690-1692 Henry Kelsey
+      aftermath:
+      - Bill C-39 (S.C. 2026, c. 36) & 2026 Hydro/Uranium/Churchill/Trunkline Corridors
+      modern_successors:
+      - Ongoing data-gathering & counsel-review draft
+    linked_vectors:
+    - CRE-0001
+    - CRE-0003
+    - CRE-0004
+    - CRE-0010
+    primary_source: S.C. 2026, c. 36 Part 1; House CC39 briefs (local vault)
+    corroborating_sources: turtle-island-ca-nunavut-inuit-master-litigation
+    source_families:
+    - government_archive
+    - research_lead
+    citation: Building Canada Strong Act, S.C. 2026, c. 36, Part 1
+    evidence_hook: Supports Haida / Mikisew Cree / Clyde River adequacy-of-consultation & cumulative-effects evidentiary
+      framing.
+    source_artifact_id: BILL_C39_ROYAL_ASSENT_HTML;BRIEF_ECOJUSTICE;BRIEF_ICA
+    sha256_hash: 248698538bce130e559ec1b282dfa7d6b8fd8ac842e99420cbb6450525ea3247
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    traceability_tier: 2
+    hardened_date: '2026-12-30'
+    vein_node: false
+  - vector_id: CRE-0003
+    vector_name: Bill C-39 Part 2 & Part 3 — Transport/Port Logistics & Labour Code Intervention
+    historical_date: '2026'
+    year_start: 2026
+    year_end: 2026
+    era: S1_MODERN_BILL_C39_TRIGGER
+    category: Corridor & Labour Regime
+    significance: HIGH
+    stratum: S1_MODERN_BILL_C39_TRIGGER
+    sector: CA_Strata
+    description: Restructures marine, port, rail, and trade-corridor authorities ('Keep Canada Moving') and federal
+      labour-dispute intervention powers under Canada Labour Code s. 107 ('Canada Strong for All'), reducing disruption
+      risk along export corridors intersecting Treaties 1, 4, 5, 6, 8 & 10 Cree homelands; energy trunklines, uranium,
+      hydro diversions & Hudson Bay Railway/Port.
+    actors_and_roles:
+    - name: Transport Canada
+      category: AGENCY
+      role: Corridor & port regulator
+      interest: Uninterrupted export throughput
+    - name: Railway Association of Canada (RAC)
+      category: INDUSTRY_ASSOC
+      role: CC39 brief filer
+      interest: Rail corridor predictability
+    - name: Association of Canadian Port Authorities / Marine Chamber
+      category: INDUSTRY_ASSOC
+      role: Port & shipping lobby
+      interest: Marine expansion & labour stability
+    follow_the_money: Protects freight, export-terminal, and supply-chain cashflows; restricts strike/leverage remedies
+      in federally regulated corridor sectors.
+    motive_and_quid_pro_quo: Prevent port/rail/supply-chain bottlenecks during export expansion.
+    beneficiaries_and_losers:
+      winners:
+      - Exporters
+      - Rail/port authorities
+      - Commodity shippers
+      losers:
+      - Federally regulated workers
+      - nêhiyawak (Plains Cree, Woods Cree & Swampy/Omushkego Cree Nations — SK/MB/AB)
+      successors: []
+    timeline_links:
+      antecedents:
+      - 1670 HBC Royal Charter & 1690-1692 Henry Kelsey
+      aftermath:
+      - Bill C-39 (S.C. 2026, c. 36) & 2026 Hydro/Uranium/Churchill/Trunkline Corridors
+      modern_successors:
+      - Ongoing data-gathering & counsel-review draft
+    linked_vectors:
+    - CRE-0001
+    - CRE-0002
+    - CRE-0004
+    primary_source: S.C. 2026, c. 36 Parts 2–3; RAC CC39 brief (local vault)
+    corroborating_sources: turtle-island-ca-nunavut-inuit-master-litigation
+    source_families:
+    - government_archive
+    - research_lead
+    citation: Building Canada Strong Act, S.C. 2026, c. 36, Parts 2–3
+    evidence_hook: Data-gathering & counsel-review draft lead (not verified, not adjudicated).
+    source_artifact_id: BILL_C39_ROYAL_ASSENT_HTML;BRIEF_RAC
+    sha256_hash: 248698538bce130e559ec1b282dfa7d6b8fd8ac842e99420cbb6450525ea3247
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    traceability_tier: 2
+    hardened_date: '2026-12-30'
+    vein_node: false
+  - vector_id: CRE-0004
+    vector_name: Bill C-5 (One Canadian Economy / Building Canada Act, S.C. 2025, c. 2) — Immediate Legislative
+      Predecessor
+    historical_date: '2025'
+    year_start: 2025
+    year_end: 2025
+    era: S1_MODERN_BILL_C39_TRIGGER
+    category: Predecessor Fast-Track Statute
+    significance: CRITICAL
+    stratum: S1_MODERN_BILL_C39_TRIGGER
+    sector: CA_Strata
+    description: Introduced June 6, 2025 and granted Royal Assent June 26, 2025 (20 calendar days). Created the
+      Schedule 1 'projects of national interest' fast-track framework directly preceding and expanding into Bill
+      C-39 (2026).
+    actors_and_roles:
+    - *id001
+    - *id002
+    - *id003
+    follow_the_money: Fast-tracks national-interest capital projects and enables federal loan-guarantee / financing
+      alignment.
+    motive_and_quid_pro_quo: Establish Cabinet-level statutory shortcutting precedent ahead of the broader Bill
+      C-39 omnibus overhaul.
+    beneficiaries_and_losers:
+      winners:
+      - Designated project proponents
+      - Federal trade-corridor strategy
+      losers:
+      - nêhiyawak (Plains Cree, Woods Cree & Swampy/Omushkego Cree Nations — SK/MB/AB)
+      successors: []
+    timeline_links:
+      antecedents:
+      - 1670 HBC Royal Charter & 1690-1692 Henry Kelsey
+      aftermath:
+      - Bill C-39 (S.C. 2026, c. 36) & 2026 Hydro/Uranium/Churchill/Trunkline Corridors
+      modern_successors:
+      - Ongoing data-gathering & counsel-review draft
+    linked_vectors:
+    - CRE-0001
+    - CRE-0002
+    - CRE-0003
+    - CRE-0005
+    - CRE-0006
+    primary_source: parl.ca — S.C. 2025, c. 2 (local vault)
+    corroborating_sources: turtle-island-ca-nunavut-inuit-master-litigation
+    source_families:
+    - government_archive
+    - research_lead
+    citation: One Canadian Economy Act / Building Canada Act, S.C. 2025, c. 2 (Bill C-5, Royal Assent June 26, 2025)
+    evidence_hook: Data-gathering & counsel-review draft lead (not verified, not adjudicated).
+    source_artifact_id: BILL_C5_SUMMARY_HTML;BILL_C5_ROYAL_ASSENT_HTML
+    sha256_hash: 6ca206635ab330680779f2e6e731cca616407238b0d36cf21c882b75d36f86e8
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    traceability_tier: 2
+    hardened_date: '2026-12-30'
+    vein_node: false
+  - vector_id: CRE-0005
+    vector_name: UNDRIP Act (S.C. 2021, c. 14) & FPIC Consistency Conflict with Bill C-39
+    historical_date: 2021-2026
+    year_start: 2021
+    year_end: 2026
+    era: S1_MODERN_BILL_C39_TRIGGER
+    category: International / Domestic Statutory Tension
+    significance: HIGH
+    stratum: S1_MODERN_BILL_C39_TRIGGER
+    sector: CA_Strata
+    description: Parliament enacted the United Nations Declaration on the Rights of Indigenous Peoples Act (S.C.
+      2021, c. 14) requiring federal laws to be aligned with UNDRIP, including Free, Prior, and Informed Consent
+      (Arts. 19, 26, 29, 32). Bill C-39 passed without amendments embedding s. 35, Duty to Consult, or UNDRIP/FPIC
+      safeguards.
+    actors_and_roles:
+    - name: Crown in Right of Canada
+      category: STATE
+      role: Statutory alignment duty-holder
+      interest: Avoid binding Indigenous veto
+    - name: NWAC / Indigenous Leadership Initiative / Amnesty International
+      category: INDIGENOUS_ORG
+      role: CC39 human-rights & FPIC filers
+      interest: Enforce UNDRIP alignment
+    follow_the_money: Lack of FPIC gate protects proponent financing certainty and avoids equity/royalty holdouts.
+    motive_and_quid_pro_quo: Frame UNDRIP as aspirational rather than operational veto over fast-tracked development.
+    beneficiaries_and_losers:
+      winners:
+      - Fast-track proponents
+      - Crown executive discretion
+      losers:
+      - nêhiyawak (Plains Cree, Woods Cree & Swampy/Omushkego Cree Nations — SK/MB/AB)
+      successors: []
+    timeline_links:
+      antecedents:
+      - 1670 HBC Royal Charter & 1690-1692 Henry Kelsey
+      aftermath:
+      - Bill C-39 (S.C. 2026, c. 36) & 2026 Hydro/Uranium/Churchill/Trunkline Corridors
+      modern_successors:
+      - Ongoing data-gathering & counsel-review draft
+    linked_vectors:
+    - CRE-0001
+    - CRE-0004
+    - CRE-0006
+    - CRE-VEC-0002
+    primary_source: S.C. 2021, c. 14 (local vault); CC39 briefs
+    corroborating_sources: turtle-island-ca-nunavut-inuit-master-litigation
+    source_families:
+    - government_archive
+    - research_lead
+    citation: United Nations Declaration on the Rights of Indigenous Peoples Act, S.C. 2021, c. 14
+    evidence_hook: Data-gathering & counsel-review draft lead (not verified, not adjudicated).
+    source_artifact_id: BILL_C15_UNDRIP_HTML;BRIEF_NWAC;BRIEF_ILI
+    sha256_hash: 612ddbde699159eebdb92de1f27b2933e29351ed9807a7c4cfd4b1f3c1baf88e
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    traceability_tier: 2
+    hardened_date: '2026-12-30'
+    vein_node: false

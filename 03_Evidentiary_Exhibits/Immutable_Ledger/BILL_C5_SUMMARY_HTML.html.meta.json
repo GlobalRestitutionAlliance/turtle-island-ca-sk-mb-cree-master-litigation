@@ -1,0 +1,13 @@
+{
+  "key": "BILL_C5_SUMMARY_HTML",
+  "filename": "BILL_C5_SUMMARY_HTML.html",
+  "origin": "LOCAL_COPY_FROM_PRAIRIES_METIS_LEDGER",
+  "origin_file": "MET-SRC-003_bill_c_5_45_1_one_canadian_economy_act_building.html",
+  "url": "https://www.parl.ca/legisinfo/en/bill/45-1/c-5",
+  "sha256": "6ca206635ab330680779f2e6e731cca616407238b0d36cf21c882b75d36f86e8",
+  "bytes": 79208,
+  "status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
+  "captured_at": "2026-12-30T05:38:57Z",
+  "vault_indexed_at": "2026-12-30T07:45:28.713755+00:00",
+  "repo_ledger_path": "03_Evidentiary_Exhibits/Immutable_Ledger/BILL_C5_SUMMARY_HTML.html"
+}
