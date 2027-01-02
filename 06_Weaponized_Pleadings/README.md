@@ -1,7 +1,7 @@
 # 06_Weaponized_Pleadings — Plains Cree Nations; Woods Cree / Swampy Cree Nations
 
 **Status:** `SCAFFOLD` — seed directory only. No filing, no cited instrument, no asserted claim.
-**Repository:** `turtle-island-ca-sk-mb-cree-master-litigation`
+**Repository:** `turtle-island-ca-sk-cree-master-litigation`
 **Updated:** 2026-12-30
 
 ## Purpose

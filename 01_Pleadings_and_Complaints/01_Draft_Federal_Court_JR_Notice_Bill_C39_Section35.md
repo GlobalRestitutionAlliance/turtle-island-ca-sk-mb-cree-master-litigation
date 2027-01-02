@@ -1,7 +1,7 @@
 # Draft Federal Court Notice of Application — Judicial Review (Bill C-39 (S.C. 2026, c. 36) & 2026 Hydro/Uranium/Churchill/Trunkline Corridors)
 
 > **DRAFT FOR QUALIFIED COUNSEL REVIEW — NOT FILED — NOT LEGAL ADVICE — PENDING VERIFICATION**
-> Campaign: turtle-island-ca-sk-mb-cree-master-litigation | Offender: Canada (Crown in Right of Canada) & Crowns in Right of SK, MB & AB | Affected: nêhiyawak (Plains Cree, Woods Cree & Swampy/Omushkego Cree Nations — SK/MB/AB) | Updated: 2026-12-30
+> Campaign: turtle-island-ca-sk-cree-master-litigation | Offender: Canada (Crown in Right of Canada) & Crowns in Right of SK, MB & AB | Affected: nêhiyawak (Plains Cree, Woods Cree & Swampy/Omushkego Cree Nations — SK/MB/AB) | Updated: 2026-12-30
 
 ## 1. Nature of Draft & Parties
 

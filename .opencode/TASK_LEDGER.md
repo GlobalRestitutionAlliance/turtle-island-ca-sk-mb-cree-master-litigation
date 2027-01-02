@@ -1,4 +1,4 @@
-# TASK LEDGER — `turtle-island-ca-sk-mb-cree-master-litigation`
+# TASK LEDGER — `turtle-island-ca-sk-cree-master-litigation`
 
 **Repository-local ledger.** Cross-repository batch records live outside this repository
 (advisory only; see `00_Master_Knowledge_Base/CROSS_REPO_LINKS.md`).

@@ -1,5 +1,5 @@
 schema_version: '1.0'
-campaign: turtle-island-ca-sk-mb-cree-master-litigation
+campaign: turtle-island-ca-sk-cree-master-litigation
 policy: Declarative SHA-256 bindings linking Immutable_Ledger exhibits to vectors.
   Zero VERIFIED claims.
 bound_vector_count: 12

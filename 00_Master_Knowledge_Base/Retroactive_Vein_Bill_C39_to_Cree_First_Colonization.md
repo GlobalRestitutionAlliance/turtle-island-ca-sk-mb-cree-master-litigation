@@ -1,6 +1,6 @@
 # RETROACTIVE VEIN: Bill C-39 (S.C. 2026, c. 36) & 2026 Hydro/Uranium/Churchill/Trunkline Corridors → 1670 HBC Royal Charter & 1690-1692 Henry Kelsey
 
-**Campaign:** `turtle-island-ca-sk-mb-cree-master-litigation` | **Offending Nation:** Canada (Crown in Right of Canada) & Crowns in Right of SK, MB & AB (`CA`) | **Affected People:** nêhiyawak (Plains Cree, Woods Cree & Swampy/Omushkego Cree Nations — SK/MB/AB)
+**Campaign:** `turtle-island-ca-sk-cree-master-litigation` | **Offending Nation:** Canada (Crown in Right of Canada) & Crowns in Right of SK, MB & AB (`CA`) | **Affected People:** nêhiyawak (Plains Cree, Woods Cree & Swampy/Omushkego Cree Nations — SK/MB/AB)
 **Engine:** `retroactive_vein_strata_engine.py v1.0.0` | **Updated:** 2026-12-30
 > *Data-gathering, research-mapping & draft-preparation artifact — NOT verified, NOT adjudicated, NOT legal advice.*
 

@@ -1,7 +1,7 @@
 # Master Chain of Custody Log: Cree (Plains & Woods) — Canada (Saskatchewan/Manitoba)
 
 > **Custodian:** Global Restitution Alliance Maintainer Council
-> **Planned remote:** `GlobalRestitutionAlliance/turtle-island-ca-sk-mb-cree-master-litigation` (not yet created — pending TRIPLE AUTHORIZATION)
+> **Planned remote:** `GlobalRestitutionAlliance/turtle-island-ca-sk-cree-master-litigation` (not yet created — pending TRIPLE AUTHORIZATION)
 > **Hash Standard:** SHA-256 (NIST FIPS 180-4)
 > **Line Endings:** Strict Unix LF (`\n`)
 

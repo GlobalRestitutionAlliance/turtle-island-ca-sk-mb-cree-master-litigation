@@ -1,7 +1,7 @@
 # Draft Statement of Claim — Fiduciary Breach & Continuing Wrongs (1670 HBC Royal Charter & 1690-1692 Henry Kelsey to 2026)
 
 > **DRAFT FOR QUALIFIED COUNSEL REVIEW — NOT FILED — NOT LEGAL ADVICE — PENDING VERIFICATION**
-> Campaign: turtle-island-ca-sk-mb-cree-master-litigation | Offender: Canada (Crown in Right of Canada) & Crowns in Right of SK, MB & AB | Affected: nêhiyawak (Plains Cree, Woods Cree & Swampy/Omushkego Cree Nations — SK/MB/AB) | Updated: 2026-12-30
+> Campaign: turtle-island-ca-sk-cree-master-litigation | Offender: Canada (Crown in Right of Canada) & Crowns in Right of SK, MB & AB | Affected: nêhiyawak (Plains Cree, Woods Cree & Swampy/Omushkego Cree Nations — SK/MB/AB) | Updated: 2026-12-30
 
 ## 1. Retroactive Historical Spine
 

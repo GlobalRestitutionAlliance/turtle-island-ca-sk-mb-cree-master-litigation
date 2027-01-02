@@ -1,6 +1,6 @@
 # Bill C-39 (`451/CC39`) Briefs — Extracted Primary-Text Digest
 
-**Campaign:** `turtle-island-ca-sk-mb-cree-master-litigation` | **Extracted PDFs:** **13** | **Engine:** `pymupdf` (local CPU, `$0` cloud inference) | **Updated:** 2026-12-30
+**Campaign:** `turtle-island-ca-sk-cree-master-litigation` | **Extracted PDFs:** **13** | **Engine:** `pymupdf` (local CPU, `$0` cloud inference) | **Updated:** 2026-12-30
 > *Mechanical text extraction from locally hashed `ourcommons.ca` PDF briefs (`PUBLIC_CAPTURE_UNAUTHENTICATED`). No legal verification performed; counsel reviews verbatim PDFs in `03_Evidentiary_Exhibits/Immutable_Ledger/`.*
 
 | Key | Pages | SHA-256 (prefix) | Statutory / Thematic Hits | Opening Verbatim Excerpt |

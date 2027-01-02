@@ -1,7 +1,7 @@
-# turtle-island-ca-sk-mb-cree-master-litigation
+# turtle-island-ca-sk-cree-master-litigation
 
 **Offending Nation:** Canada (Crown in Right of Canada) & Crowns in Right of SK, MB & AB (`CA`) | **Affected People:** nêhiyawak (Plains Cree, Woods Cree & Swampy/Omushkego Cree Nations — SK/MB/AB)
-**Repository Status:** `LIVE_PUBLIC_GRA` — `https://github.com/GlobalRestitutionAlliance/turtle-island-ca-sk-mb-cree-master-litigation`
+**Repository Status:** `LIVE_PUBLIC_GRA` — `https://github.com/GlobalRestitutionAlliance/turtle-island-ca-sk-cree-master-litigation`
 **Template Baseline:** `latam-us-cu-cuba-master-litigation` (`CUBA_BASELINE_STANDARD.md` — canonical `00`–`09`+`99` layout, `3d-timeline-engine/1.0`)
 **Primary Sister Flagship:** [`turtle-island-ca-nu-nunavut-inuit-master-litigation`](https://github.com/GlobalRestitutionAlliance/turtle-island-ca-nu-nunavut-inuit-master-litigation)
 **Updated:** 2027-01-02

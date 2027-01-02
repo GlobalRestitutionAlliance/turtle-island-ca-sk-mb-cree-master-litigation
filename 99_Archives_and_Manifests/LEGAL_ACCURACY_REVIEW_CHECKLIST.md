@@ -1,4 +1,4 @@
-# Phase H Legal Accuracy Review Checklist — turtle-island-ca-sk-mb-cree-master-litigation
+# Phase H Legal Accuracy Review Checklist — turtle-island-ca-sk-cree-master-litigation
 
 **Status:** `PENDING_QUALIFIED_COUNSEL_REVIEW` (0 items signed off)
 

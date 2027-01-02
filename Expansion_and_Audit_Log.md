@@ -2,8 +2,8 @@
 
 ## Inception (2026-12-28)
 - **Repository created from candidate batch 2026-12-28** under Naming Contract v2
-  (`ops-meta-repo-registry`): `turtle-island-ca-sk-mb-cree-master-litigation`.
-- **Local workspace:** `US TURTLE ISLAND NATIVES / turtle-island-ca-sk-mb-cree-master-litigation`.
+  (`ops-meta-repo-registry`): `turtle-island-ca-sk-cree-master-litigation`.
+- **Local workspace:** `US TURTLE ISLAND NATIVES / turtle-island-ca-sk-cree-master-litigation`.
 - **Template baseline:** `latam-us-cu-cuba-master-litigation` (Cuba quality bar),
   per `WORKFLOW_REPLICATION_PLAYBOOK.md` Phases A-C.
 - **Scale model:** West Papua per-offender pattern (one repo per offending nation;
@@ -27,3 +27,6 @@
 
 ## 2027-01-02 — Wave 2/3 Deep Mining, CAS Sidecars & Homogenization
 - Synchronized canonical `00`–`09`+`99` structure + 7 scaffold index docs, refreshed user-facing docs (`README`, `Master_Armory_Manifest`, `GOVERNANCE`), applied approved `cas.pointer/1` `cas_sha256` sidecars (**24/24**), updated live totals (**17** vectors, **28** actors, **32** bidirectional edges, **3** interlocks, **0** `VERIFIED` — volunteer counsel review).
+
+## 2027-01-02 — Homogenized 1-Code Turtle Island Rename (`turtle-island-ca-sk-mb-cree-master-litigation` → `turtle-island-ca-sk-cree-master-litigation`)
+- Aligned slug to 100% US↔CA Turtle Island naming grammar and Pan-Americas 1-Nation-Per-Offending-Country standard; GitHub 301 redirect preserved.

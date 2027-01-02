@@ -1,4 +1,4 @@
-# Governance — turtle-island-ca-sk-mb-cree-master-litigation
+# Governance — turtle-island-ca-sk-cree-master-litigation
 
 1. **Permanent Standard:** `CUBA_BASELINE_STANDARD.md` (canonical `00`–`09`+`99` structure, SHA-256 integrity manifest, honest gaps, strict Unix LF outside raw `Immutable_Ledger/`).
 2. **Evidence & Verification:** Research-gathering and draft-preparation corpus only. Zero records are marked `VERIFIED` by automated tooling; verification and legal review are performed exclusively by volunteer counsel.
