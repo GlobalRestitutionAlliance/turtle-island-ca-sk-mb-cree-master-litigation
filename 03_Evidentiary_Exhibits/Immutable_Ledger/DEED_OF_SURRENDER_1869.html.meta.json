@@ -9,5 +9,11 @@
   "status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
   "captured_at": "2026-12-30T07:45:28.720755+00:00",
   "vault_indexed_at": "2026-12-30T07:45:28.720755+00:00",
-  "repo_ledger_path": "03_Evidentiary_Exhibits/Immutable_Ledger/DEED_OF_SURRENDER_1869.html"
+  "repo_ledger_path": "03_Evidentiary_Exhibits/Immutable_Ledger/DEED_OF_SURRENDER_1869.html",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "e1e0c94db995fe635298004276822b72bbacf686d2e06380c264c161509d0502",
+  "cas_rel": "objects/e1/e0/e1e0c94db995fe635298004276822b72bbacf686d2e06380c264c161509d0502.html",
+  "cas_bytes": 18118,
+  "cas_ext": ".html",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

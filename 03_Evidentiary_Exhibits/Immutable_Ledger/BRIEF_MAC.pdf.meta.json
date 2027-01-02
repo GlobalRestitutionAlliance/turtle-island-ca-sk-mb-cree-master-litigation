@@ -9,5 +9,11 @@
   "status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
   "captured_at": "2026-12-30T07:45:28.734759+00:00",
   "vault_indexed_at": "2026-12-30T07:45:28.734759+00:00",
-  "repo_ledger_path": "03_Evidentiary_Exhibits/Immutable_Ledger/BRIEF_MAC.pdf"
+  "repo_ledger_path": "03_Evidentiary_Exhibits/Immutable_Ledger/BRIEF_MAC.pdf",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "8193864b7e2abae43aa4a28d2986466c22cc5555017650600fbd502101cca0bd",
+  "cas_rel": "objects/81/93/8193864b7e2abae43aa4a28d2986466c22cc5555017650600fbd502101cca0bd.pdf",
+  "cas_bytes": 257027,
+  "cas_ext": ".pdf",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

@@ -9,5 +9,11 @@
   "status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
   "captured_at": "2026-12-30T05:38:56Z",
   "vault_indexed_at": "2026-12-30T07:45:28.709755+00:00",
-  "repo_ledger_path": "03_Evidentiary_Exhibits/Immutable_Ledger/BILL_C39_SUMMARY_HTML.html"
+  "repo_ledger_path": "03_Evidentiary_Exhibits/Immutable_Ledger/BILL_C39_SUMMARY_HTML.html",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "3e04c33259dc5f32d0933107c6f8a7808695b47e81c97d374e2cadeb7b684d9b",
+  "cas_rel": "objects/3e/04/3e04c33259dc5f32d0933107c6f8a7808695b47e81c97d374e2cadeb7b684d9b.html",
+  "cas_bytes": 96752,
+  "cas_ext": ".html",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

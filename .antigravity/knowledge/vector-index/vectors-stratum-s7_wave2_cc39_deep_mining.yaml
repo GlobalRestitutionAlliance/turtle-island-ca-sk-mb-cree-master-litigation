@@ -1,0 +1,99 @@
+vector_index:
+  campaign: turtle-island-ca-sk-mb-cree-master-litigation
+  engine: retroactive_vein_strata_engine v1.0.0
+  stratum: S7_WAVE2_CC39_DEEP_MINING
+  total_vectors: 2
+  last_updated: '2027-01-02T07:11:50Z'
+  vectors:
+  - vector_id: CRE-s7w2-0001
+    vector_name: 'Wave2 CC39 Deep Mining — Indigenous Rights Governance (sk-mb-cree): BRIEF_ALEXANDER_FN, BRIEF_MIKISEW_CREE'
+    historical_date: 2025-2026
+    year_start: 2025
+    year_end: 2026
+    era: S7_WAVE2_CC39_DEEP_MINING
+    category: CC39 Brief-Cluster Vector
+    significance: HIGH
+    stratum: S7_WAVE2_CC39_DEEP_MINING
+    sector: CA_Strata
+    description: Grounded in cc39_corpus_fts5.sqlite row(s) BRIEF_ALEXANDER_FN p.1, BRIEF_MIKISEW_CREE p.1 (sha256:034e79ad8858…); unauthenticated public capture of the 45th Parl. CC39 committee record.
+    actors_and_roles:
+    - name: Alexander Fn (CC39 brief filer)
+      category: CC39_BRIEF_FILER
+      role: Submitted brief to the 45th Parl. CC39 committee
+      interest: Not established on current corpus
+    - name: Cree Mikisew (CC39 brief filer)
+      category: CC39_BRIEF_FILER
+      role: Submitted brief to the 45th Parl. CC39 committee
+      interest: Not established on current corpus
+    follow_the_money: No monetary flows are quantified in corpus row(s) BRIEF_ALEXANDER_FN p.1, BRIEF_MIKISEW_CREE p.1; funding-path analysis pending primary-source capture.
+    motive_and_quid_pro_quo: Motives/incentives are not established on the current corpus; see cited passages in BRIEF_ALEXANDER_FN, BRIEF_MIKISEW_CREE.
+    beneficiaries_and_losers:
+      winners: []
+      losers: []
+      successors: []
+    timeline_links:
+      antecedents:
+      - CRE-0001
+      aftermath:
+      - Bill C-39 implementation & judicial-review record (pending primary-source capture)
+      modern_successors: []
+    linked_vectors:
+    - CRE-0001
+    primary_source: 'https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14314187/br-external/AlexanderFirstNation-e.pdf (ourcommons.ca CC39 brief; local vault: cc39_corpus_fts5.sqlite)'
+    corroborating_sources: cc39_corpus_fts5.sqlite (306 briefs; briefs/citations/pages_fts)
+    source_families:
+    - parliamentary_committee_record
+    citation: Building Canada Strong Act (Bill C-39, S.C. 2026, c. 36) — BRIEF_ALEXANDER_FN p.1
+    evidence_hook: 'Corpus-grounded lead (not verified, not adjudicated): indigenous rights governance signal in BRIEF_ALEXANDER_FN p.1, BRIEF_MIKISEW_CREE p.1.'
+    source_artifact_id: BRIEF_ALEXANDER_FN;BRIEF_MIKISEW_CREE
+    sha256_hash: 034e79ad885818b49897ca8f08f236cb7855169062e58fe0f8f68953f9a8e6ce
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    traceability_tier: 2
+    hardened_date: '2027-01-02'
+    vein_node: true
+  - vector_id: CRE-s7w2-0002
+    vector_name: 'Wave2 CC39 Deep Mining — Precedent Reference re Impact Assessment Act, 2023 SCC 23 (grounded: BRIEF_STURGEON_LAKE_CREE p.5)'
+    historical_date: 2025-2026
+    year_start: 2025
+    year_end: 2026
+    era: S7_WAVE2_CC39_DEEP_MINING
+    category: CC39 Precedent-Citation Vector
+    significance: HIGH
+    stratum: S7_WAVE2_CC39_DEEP_MINING
+    sector: CA_Strata
+    description: Grounded in cc39_corpus_fts5.sqlite row(s) BRIEF_STURGEON_LAKE_CREE p.5 (sha256:e52d10c20f11…); unauthenticated public capture of the 45th Parl. CC39 committee record.
+    actors_and_roles:
+    - name: Cree Lake Sturgeon (CC39 brief filer)
+      category: CC39_BRIEF_FILER
+      role: Submitted brief to the 45th Parl. CC39 committee
+      interest: Not established on current corpus
+    - name: Reference re Impact Assessment Act, 2023 SCC 23
+      category: CASE_AUTHORITY_CITED
+      role: Authority cited in the CC39 brief record (citations table)
+      interest: See cited brief passage
+    follow_the_money: No monetary flows are quantified in corpus row(s) BRIEF_STURGEON_LAKE_CREE p.5; funding-path analysis pending primary-source capture.
+    motive_and_quid_pro_quo: Motives/incentives are not established on the current corpus; see cited passages in BRIEF_STURGEON_LAKE_CREE.
+    beneficiaries_and_losers:
+      winners: []
+      losers: []
+      successors: []
+    timeline_links:
+      antecedents:
+      - CRE-0001
+      aftermath:
+      - Bill C-39 implementation & judicial-review record (pending primary-source capture)
+      modern_successors: []
+    linked_vectors:
+    - CRE-0001
+    primary_source: 'https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14327322/br-external/SturgeonLakeCreeNation-e.pdf (ourcommons.ca CC39 brief; local vault: cc39_corpus_fts5.sqlite)'
+    corroborating_sources: cc39_corpus_fts5.sqlite (306 briefs; briefs/citations/pages_fts)
+    source_families:
+    - parliamentary_committee_record
+    citation: Reference re Impact Assessment Act, 2023 SCC 23 — cited in BRIEF_STURGEON_LAKE_CREE p.5
+    evidence_hook: 'Corpus-grounded lead (not verified, not adjudicated): Reference re Impact Assessment Act, 2023 SCC 23 cited at BRIEF_STURGEON_LAKE_CREE p.5.'
+    source_artifact_id: BRIEF_STURGEON_LAKE_CREE
+    sha256_hash: e52d10c20f113c5b6ae2d221436fa641adc118dd75eb4a2d29f23d8f3c99704f
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    traceability_tier: 2
+    hardened_date: '2027-01-02'
+    vein_node: true

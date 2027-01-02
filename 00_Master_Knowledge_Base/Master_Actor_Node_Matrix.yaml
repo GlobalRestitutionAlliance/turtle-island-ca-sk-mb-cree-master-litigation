@@ -1,113 +1,35 @@
 campaign: turtle-island-ca-sk-mb-cree-master-litigation
-total_entities: 24
+total_entities: 28
 entities:
 - name: Crown in Right of Canada
   category: STATE
   span: 2021-2026
   mentions: 3
   vectors:
-  - CRE-0005
-  - CRE-0004
   - CRE-0001
-- name: Supreme Court of Canada
-  category: COURT
-  span: 1982-2024
-  mentions: 2
-  vectors:
-  - CRE-0007
-  - CRE-0006
+  - CRE-0004
+  - CRE-0005
 - name: Parliament of Canada (45th Parl., 1st Sess.)
   category: LEGISLATURE
   span: 2025-2026
   mentions: 2
   vectors:
-  - CRE-0004
   - CRE-0001
+  - CRE-0004
 - name: Assembly of First Nations (AFN)
   category: INDIGENOUS_ORG
   span: 2025-2026
   mentions: 2
   vectors:
-  - CRE-0004
   - CRE-0001
-- name: Papacy / Holy See (Vatican)
-  category: CHURCH
-  span: 1452-1763
-  mentions: 1
-  vectors:
-  - CRE-0009
-- name: British Crown & French Crown
-  category: STATE
-  span: 1452-1763
-  mentions: 1
-  vectors:
-  - CRE-0009
-- name: Hudson's Bay Company (Henry Kelsey)
-  category: CORPORATION
-  span: 1670-1692
-  mentions: 1
-  vectors:
-  - CRE-0013
-- name: Department of Indian Affairs (later INAC / ISC / CIRNAC)
-  category: AGENCY
-  span: 1867-1996
-  mentions: 1
-  vectors:
-  - CRE-0008
-- name: Christian Churches (Catholic, Anglican, United, Presbyterian)
-  category: CHURCH
-  span: 1867-1996
-  mentions: 1
-  vectors:
-  - CRE-0008
-- name: RCMP / North-West Mounted Police
-  category: MILITARY_POLICE
-  span: 1867-1996
-  mentions: 1
-  vectors:
-  - CRE-0008
-- name: nêhiyawak / Cree Nations (Treaties 1,4,5,6,8,9,10)
-  category: FIRST_NATION
-  span: 1871-1906
-  mentions: 1
-  vectors:
-  - CRE-VEC-0001
-- name: Dominion of Canada / Sir John A. Macdonald / Hayter Reed
-  category: STATE
-  span: 1885-1951
-  mentions: 1
-  vectors:
-  - CRE-0012
-- name: Canada & SK/MB/AB
-  category: STATE
-  span: 1930-1930
-  mentions: 1
-  vectors:
-  - CRE-0011
-- name: Manitoba Hydro / Oil Sands / Uranium Miners
-  category: CORPORATION
-  span: 1967-2026
-  mentions: 1
-  vectors:
-  - CRE-0010
-- name: Mikisew Cree First Nation
-  category: FIRST_NATION
-  span: 2012-2019
-  mentions: 1
+  - CRE-0004
+- name: Supreme Court of Canada
+  category: COURT
+  span: 1982-2024
+  mentions: 2
   vectors:
   - CRE-0006
-- name: National Inquiry into MMIWG2S / NWAC
-  category: COMMISSION
-  span: 2016-2026
-  mentions: 1
-  vectors:
-  - CRE-VEC-0002
-- name: NWAC / Indigenous Leadership Initiative / Amnesty International
-  category: INDIGENOUS_ORG
-  span: 2021-2026
-  mentions: 1
-  vectors:
-  - CRE-0005
+  - CRE-0007
 - name: Prime Minister Mark Carney / Federal Cabinet
   category: EXECUTIVE
   span: 2026-2026
@@ -150,3 +72,105 @@ entities:
   mentions: 1
   vectors:
   - CRE-0003
+- name: NWAC / Indigenous Leadership Initiative / Amnesty International
+  category: INDIGENOUS_ORG
+  span: 2021-2026
+  mentions: 1
+  vectors:
+  - CRE-0005
+- name: Mikisew Cree First Nation
+  category: FIRST_NATION
+  span: 2012-2019
+  mentions: 1
+  vectors:
+  - CRE-0006
+- name: Manitoba Hydro / Oil Sands / Uranium Miners
+  category: CORPORATION
+  span: 1967-2026
+  mentions: 1
+  vectors:
+  - CRE-0010
+- name: National Inquiry into MMIWG2S / NWAC
+  category: COMMISSION
+  span: 2016-2026
+  mentions: 1
+  vectors:
+  - CRE-VEC-0002
+- name: Department of Indian Affairs (later INAC / ISC / CIRNAC)
+  category: AGENCY
+  span: 1867-1996
+  mentions: 1
+  vectors:
+  - CRE-0008
+- name: Christian Churches (Catholic, Anglican, United, Presbyterian)
+  category: CHURCH
+  span: 1867-1996
+  mentions: 1
+  vectors:
+  - CRE-0008
+- name: RCMP / North-West Mounted Police
+  category: MILITARY_POLICE
+  span: 1867-1996
+  mentions: 1
+  vectors:
+  - CRE-0008
+- name: Canada & SK/MB/AB
+  category: STATE
+  span: 1930-1930
+  mentions: 1
+  vectors:
+  - CRE-0011
+- name: Dominion of Canada / Sir John A. Macdonald / Hayter Reed
+  category: STATE
+  span: 1885-1951
+  mentions: 1
+  vectors:
+  - CRE-0012
+- name: nêhiyawak / Cree Nations (Treaties 1,4,5,6,8,9,10)
+  category: FIRST_NATION
+  span: 1871-1906
+  mentions: 1
+  vectors:
+  - CRE-VEC-0001
+- name: Papacy / Holy See (Vatican)
+  category: CHURCH
+  span: 1452-1763
+  mentions: 1
+  vectors:
+  - CRE-0009
+- name: British Crown & French Crown
+  category: STATE
+  span: 1452-1763
+  mentions: 1
+  vectors:
+  - CRE-0009
+- name: Hudson's Bay Company (Henry Kelsey)
+  category: CORPORATION
+  span: 1670-1692
+  mentions: 1
+  vectors:
+  - CRE-0013
+- name: Alexander Fn (CC39 brief filer)
+  category: CC39_BRIEF_FILER
+  span: 2025-2026
+  mentions: 1
+  vectors:
+  - CRE-s7w2-0001
+- name: Cree Mikisew (CC39 brief filer)
+  category: CC39_BRIEF_FILER
+  span: 2025-2026
+  mentions: 1
+  vectors:
+  - CRE-s7w2-0001
+- name: Cree Lake Sturgeon (CC39 brief filer)
+  category: CC39_BRIEF_FILER
+  span: 2025-2026
+  mentions: 1
+  vectors:
+  - CRE-s7w2-0002
+- name: Reference re Impact Assessment Act, 2023 SCC 23
+  category: CASE_AUTHORITY_CITED
+  span: 2025-2026
+  mentions: 1
+  vectors:
+  - CRE-s7w2-0002

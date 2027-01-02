@@ -9,5 +9,11 @@
   "status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
   "captured_at": "2026-12-30T05:55:44Z",
   "vault_indexed_at": "2026-12-30T07:45:28.711754+00:00",
-  "repo_ledger_path": "03_Evidentiary_Exhibits/Immutable_Ledger/BILL_C39_ROYAL_ASSENT_HTML.html"
+  "repo_ledger_path": "03_Evidentiary_Exhibits/Immutable_Ledger/BILL_C39_ROYAL_ASSENT_HTML.html",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "248698538bce130e559ec1b282dfa7d6b8fd8ac842e99420cbb6450525ea3247",
+  "cas_rel": "objects/24/86/248698538bce130e559ec1b282dfa7d6b8fd8ac842e99420cbb6450525ea3247.html",
+  "cas_bytes": 1628774,
+  "cas_ext": ".html",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

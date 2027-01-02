@@ -9,5 +9,11 @@
   "status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
   "captured_at": "2026-12-30T07:45:28.733760+00:00",
   "vault_indexed_at": "2026-12-30T07:45:28.733760+00:00",
-  "repo_ledger_path": "03_Evidentiary_Exhibits/Immutable_Ledger/BRIEF_RAC.pdf"
+  "repo_ledger_path": "03_Evidentiary_Exhibits/Immutable_Ledger/BRIEF_RAC.pdf",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "d0960fcd9113510dbb3fe56272dddc6c7d1b10ac7c904e06902220e00415b1cd",
+  "cas_rel": "objects/d0/96/d0960fcd9113510dbb3fe56272dddc6c7d1b10ac7c904e06902220e00415b1cd.pdf",
+  "cas_bytes": 680382,
+  "cas_ext": ".pdf",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

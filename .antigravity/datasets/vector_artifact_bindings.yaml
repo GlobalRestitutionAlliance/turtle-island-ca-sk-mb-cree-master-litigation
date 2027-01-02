@@ -1,0 +1,100 @@
+schema_version: '1.0'
+campaign: turtle-island-ca-sk-mb-cree-master-litigation
+policy: Declarative SHA-256 bindings linking Immutable_Ledger exhibits to vectors.
+  Zero VERIFIED claims.
+bound_vector_count: 12
+total_clean_ledger_artifacts: 24
+bindings:
+  CRE-0001:
+    primary_artifact_id: BILL-C39-SUMMARY-HTML
+    supporting_artifact_ids:
+    - BILL-C39-ROYAL-ASSENT-HTML
+    - CC39-REPORT-1-HTML
+    - BRIEF-AFN
+    - BRIEF-MIKISEW-CREE
+    - BRIEF-ONION-LAKE-CREE
+    - BRIEF-AMC
+    - BRIEF-FHQTC
+    - BRIEF-CARRY-THE-KETTLE
+    add_source_families:
+    - parliamentary_record
+    - public_capture_unauthenticated
+  CRE-0002:
+    primary_artifact_id: BILL-C39-ROYAL-ASSENT-HTML
+    supporting_artifact_ids:
+    - BRIEF-ECOJUSTICE
+    - BRIEF-ICA
+    add_source_families:
+    - parliamentary_record
+    - public_capture_unauthenticated
+  CRE-0003:
+    primary_artifact_id: BILL-C39-ROYAL-ASSENT-HTML
+    supporting_artifact_ids:
+    - BRIEF-RAC
+    add_source_families:
+    - parliamentary_record
+    - public_capture_unauthenticated
+  CRE-0004:
+    primary_artifact_id: BILL-C5-SUMMARY-HTML
+    supporting_artifact_ids:
+    - BILL-C5-ROYAL-ASSENT-HTML
+    add_source_families:
+    - parliamentary_record
+    - public_capture_unauthenticated
+  CRE-0005:
+    primary_artifact_id: BILL-C15-UNDRIP-HTML
+    supporting_artifact_ids:
+    - BRIEF-NWAC
+    - BRIEF-ILI
+    add_source_families:
+    - parliamentary_record
+    - public_capture_unauthenticated
+  CRE-0006:
+    primary_artifact_id: BILL-C38-2012-HTML
+    supporting_artifact_ids:
+    - BILL-C69-IAA-HTML
+    - BRIEF-MIKISEW-CREE
+    add_source_families:
+    - parliamentary_record
+    - public_capture_unauthenticated
+  CRE-0007:
+    primary_artifact_id: BILL-C15-UNDRIP-HTML
+    supporting_artifact_ids: []
+    add_source_families:
+    - parliamentary_record
+    - public_capture_unauthenticated
+  CRE-0010:
+    primary_artifact_id: BRIEF-MIKISEW-CREE
+    supporting_artifact_ids:
+    - BRIEF-ONION-LAKE-CREE
+    - BRIEF-FHQTC
+    add_source_families:
+    - parliamentary_record
+    - public_capture_unauthenticated
+  CRE-VEC-0002:
+    primary_artifact_id: BRIEF-NWAC
+    supporting_artifact_ids: []
+    add_source_families:
+    - parliamentary_record
+    - public_capture_unauthenticated
+  CRE-VEC-0001:
+    primary_artifact_id: BRIEF-MIKISEW-CREE
+    supporting_artifact_ids:
+    - BRIEF-ONION-LAKE-CREE
+    - BRIEF-AMC
+    add_source_families:
+    - parliamentary_record
+    - public_capture_unauthenticated
+  CRE-0009:
+    primary_artifact_id: ROYAL-PROCLAMATION-1763
+    supporting_artifact_ids:
+    - TREATY-OF-UTRECHT-1713
+    add_source_families:
+    - parliamentary_record
+    - public_capture_unauthenticated
+  CRE-s7w2-0001:
+    primary_artifact_id: BRIEF-MIKISEW-CREE
+    supporting_artifact_ids: []
+    add_source_families:
+    - parliamentary_record
+    - public_capture_unauthenticated

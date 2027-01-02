@@ -1,0 +1,68 @@
+vector_index:
+  campaign: turtle-island-ca-sk-mb-cree-master-litigation
+  engine: retroactive_vein_strata_engine v1.0.0
+  stratum: S5_DOCTRINE_OF_DISCOVERY_AND_IMPERIAL_CHARTERS
+  total_vectors: 1
+  last_updated: '2026-12-30T07:46:59.545049+00:00'
+  vectors:
+  - vector_id: CRE-0009
+    vector_name: Royal Proclamation of 1763, Treaty of Utrecht (1713) & Doctrine of Discovery Papal Bulls (1452–1493)
+    historical_date: 1452-1763
+    year_start: 1452
+    year_end: 1763
+    era: S5_DOCTRINE_OF_DISCOVERY_AND_IMPERIAL_CHARTERS
+    category: Imperial Legal Foundation
+    significance: CRITICAL
+    stratum: S5_DOCTRINE_OF_DISCOVERY_AND_IMPERIAL_CHARTERS
+    sector: CA_Strata
+    description: 'Traces the international/imperial legal pretext asserted over Indigenous lands: Papal Bulls Dum
+      Diversas (1452), Romanus Pontifex (1455), and Inter caetera (1493); Treaty of Utrecht (1713) purporting to
+      transfer Indigenous homelands between Britain and France without Indigenous consent; and King George III''s
+      Royal Proclamation of 1763 recognizing unceded Indian hunting grounds while reserving purchase monopoly solely
+      to the Crown.'
+    actors_and_roles:
+    - name: Papacy / Holy See (Vatican)
+      category: CHURCH
+      role: Issued Doctrine of Discovery bulls (1452–1493)
+      interest: Divide non-Christian territories between Catholic crowns
+    - name: British Crown & French Crown
+      category: STATE
+      role: Signatories to Utrecht 1713; Royal Proclamation 1763
+      interest: Imperial territorial monopoly & land-speculation control
+    follow_the_money: Crown monopoly on land cession allowed purchase at nominal sums and resale to settlers, land
+      companies, and railway syndicates at vast markups.
+    motive_and_quid_pro_quo: Establish pre-emptive 'underlying Crown title' over inhabited sovereign Indigenous
+      territories.
+    beneficiaries_and_losers:
+      winners:
+      - British/French Crowns
+      - Imperial land companies
+      - Successor Canadian Crown
+      losers:
+      - nêhiyawak (Plains Cree, Woods Cree & Swampy/Omushkego Cree Nations — SK/MB/AB)
+      - All Indigenous Nations of Turtle Island
+      successors: []
+    timeline_links:
+      antecedents:
+      - 1670 HBC Royal Charter & 1690-1692 Henry Kelsey
+      aftermath:
+      - Bill C-39 (S.C. 2026, c. 36) & 2026 Hydro/Uranium/Churchill/Trunkline Corridors
+      modern_successors:
+      - Ongoing data-gathering & counsel-review draft
+    linked_vectors:
+    - CRE-0008
+    - CRE-0013
+    primary_source: Royal Proclamation 1763 & Treaty of Utrecht 1713 (local vault)
+    corroborating_sources: turtle-island-ca-nu-nunavut-inuit-master-litigation
+    source_families:
+    - government_archive
+    - research_lead
+    citation: Royal Proclamation of 1763 (R.S.C. 1985, App. II, No. 1); Treaty of Utrecht (1713); Inter caetera
+      (1493)
+    evidence_hook: Data-gathering & counsel-review draft lead (not verified, not adjudicated).
+    source_artifact_id: ROYAL_PROCLAMATION_1763;TREATY_OF_UTRECHT_1713
+    sha256_hash: eec871a6dcb75564753bd2cceba842b20ac1661434685965490240f0bc6c4945
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    traceability_tier: 2
+    hardened_date: '2026-12-30'
+    vein_node: true

@@ -1,0 +1,61 @@
+vector_index:
+  campaign: turtle-island-ca-sk-mb-cree-master-litigation
+  engine: retroactive_vein_strata_engine v1.0.0
+  stratum: S2_MMIWG2S_AND_SYSTEMIC_HARM
+  total_vectors: 1
+  last_updated: '2026-12-30T07:46:59.545049+00:00'
+  vectors:
+  - vector_id: CRE-VEC-0002
+    vector_name: Missing and Murdered Indigenous Women, Girls and 2S (MMIWG2S) inquiries (verify Canadian inquiry
+      record)
+    historical_date: 2016-2026
+    year_start: 2016
+    year_end: 2026
+    era: S2_MMIWG2S_AND_SYSTEMIC_HARM
+    category: Human Rights & Genocide Finding
+    significance: CRITICAL
+    stratum: S2_MMIWG2S_AND_SYSTEMIC_HARM
+    sector: CA_Strata
+    description: Preserved existing skeleton vector. The 2019 National Inquiry into MMIWG2S documented systemic
+      violence, policing failures, and direct linkage between transient resource-corridor 'man camps' (pipelines,
+      mining, hydro) and elevated violence against Indigenous women, girls, and 2SLGBTQQIA+ people — directly implicated
+      by Bill C-39 fast-tracked corridor buildouts.
+    actors_and_roles:
+    - name: National Inquiry into MMIWG2S / NWAC
+      category: COMMISSION
+      role: Inquiry & national advocacy (NWAC CC39 brief)
+      interest: Implement 231 Calls for Justice
+    follow_the_money: Externalized human-security & policing costs linked to boom-corridor work camps.
+    motive_and_quid_pro_quo: Fast-track remote extractive/corridor camps without mandatory gender-based safety &
+      community-controlled impact gates.
+    beneficiaries_and_losers:
+      winners:
+      - Unregulated boom-camp economies
+      losers:
+      - Indigenous women, girls & 2S people
+      successors: []
+    timeline_links:
+      antecedents:
+      - 1670 HBC Royal Charter & 1690-1692 Henry Kelsey
+      aftermath:
+      - Bill C-39 (S.C. 2026, c. 36) & 2026 Hydro/Uranium/Churchill/Trunkline Corridors
+      modern_successors:
+      - Ongoing data-gathering & counsel-review draft
+    linked_vectors:
+    - CRE-0001
+    - CRE-0005
+    - CRE-0010
+    primary_source: NWAC CC39 brief (local vault); MMIWG2S Final Report 2019 (PENDING_PRIMARY_SOURCE)
+    corroborating_sources: turtle-island-ca-nu-nunavut-inuit-master-litigation
+    source_families:
+    - government_archive
+    - research_lead
+    citation: Missing and Murdered Indigenous Women, Girls and 2S (MMIWG2S) inquiries (verify Canadian inquiry record)
+      (PENDING_PRIMARY_SOURCE)
+    evidence_hook: Data-gathering & counsel-review draft lead (not verified, not adjudicated).
+    source_artifact_id: BRIEF_NWAC
+    sha256_hash: e19ab47a277a3f09efbc7ad93652683d02fce65ff9e2bdb340a15ca35485853e
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    traceability_tier: 2
+    hardened_date: '2026-12-30'
+    vein_node: true

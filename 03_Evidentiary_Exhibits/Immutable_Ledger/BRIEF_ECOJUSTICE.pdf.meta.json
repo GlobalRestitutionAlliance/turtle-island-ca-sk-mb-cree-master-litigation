@@ -9,5 +9,11 @@
   "status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
   "captured_at": "2026-12-30T07:45:28.735758+00:00",
   "vault_indexed_at": "2026-12-30T07:45:28.735758+00:00",
-  "repo_ledger_path": "03_Evidentiary_Exhibits/Immutable_Ledger/BRIEF_ECOJUSTICE.pdf"
+  "repo_ledger_path": "03_Evidentiary_Exhibits/Immutable_Ledger/BRIEF_ECOJUSTICE.pdf",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "76f88fa0b9c4a26f032dc37398922eed9372db56ef9cf35b77e49c6441caf2ee",
+  "cas_rel": "objects/76/f8/76f88fa0b9c4a26f032dc37398922eed9372db56ef9cf35b77e49c6441caf2ee.pdf",
+  "cas_bytes": 327627,
+  "cas_ext": ".pdf",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

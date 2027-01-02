@@ -9,5 +9,11 @@
   "status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
   "captured_at": "2026-12-30T07:45:28.736759+00:00",
   "vault_indexed_at": "2026-12-30T07:45:28.736759+00:00",
-  "repo_ledger_path": "03_Evidentiary_Exhibits/Immutable_Ledger/BRIEF_CCIB.pdf"
+  "repo_ledger_path": "03_Evidentiary_Exhibits/Immutable_Ledger/BRIEF_CCIB.pdf",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "f6d289239284fcfbf787156cdebdc903fc81f6725c42b15de3a54d6b85e6d5db",
+  "cas_rel": "objects/f6/d2/f6d289239284fcfbf787156cdebdc903fc81f6725c42b15de3a54d6b85e6d5db.pdf",
+  "cas_bytes": 307125,
+  "cas_ext": ".pdf",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

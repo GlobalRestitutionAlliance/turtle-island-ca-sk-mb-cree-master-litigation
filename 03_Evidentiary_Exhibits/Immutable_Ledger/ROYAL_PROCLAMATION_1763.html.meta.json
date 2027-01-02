@@ -9,5 +9,11 @@
   "status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
   "captured_at": "2026-12-30T05:55:49Z",
   "vault_indexed_at": "2026-12-30T07:45:28.719754+00:00",
-  "repo_ledger_path": "03_Evidentiary_Exhibits/Immutable_Ledger/ROYAL_PROCLAMATION_1763.html"
+  "repo_ledger_path": "03_Evidentiary_Exhibits/Immutable_Ledger/ROYAL_PROCLAMATION_1763.html",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "eec871a6dcb75564753bd2cceba842b20ac1661434685965490240f0bc6c4945",
+  "cas_rel": "objects/ee/c8/eec871a6dcb75564753bd2cceba842b20ac1661434685965490240f0bc6c4945.html",
+  "cas_bytes": 19385,
+  "cas_ext": ".html",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

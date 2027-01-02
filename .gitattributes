@@ -12,3 +12,7 @@
 
 # Raw captured primary artifacts must remain byte-identical for SHA-256 parity
 03_Evidentiary_Exhibits/Immutable_Ledger/** binary
+
+# Preserve raw exhibit bytes for SHA-256 parity
+03_Evidentiary_Exhibits/Immutable_Ledger/* -text
+03_Evidentiary_Exhibits/Immutable_Ledger/*.meta.json text eol=lf

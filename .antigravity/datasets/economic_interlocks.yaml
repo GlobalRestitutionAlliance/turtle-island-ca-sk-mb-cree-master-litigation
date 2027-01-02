@@ -1,0 +1,48 @@
+schema_version: '1.0'
+campaign: turtle-island-ca-sk-mb-cree-master-litigation
+total_interlocks: 3
+interlocks:
+- chain_id: CRE-INT-01
+  era_span: 1452–2026
+  actors: Papacy -> British/French Crowns -> Dominion of Canada -> Bill C-39 Cabinet
+  mechanism: Doctrine of Discovery -> Royal Proclamation / imperial charter -> 'Regions
+    of National Interest' unilateral geographic zoning
+  benefactors: Imperial & federal treasuries, licensed resource syndicates
+  cost_bearers: Affected First Nations & Indigenous rights-holders
+  linked_vectors:
+  - CRE-0001
+  - CRE-VEC-0002
+  - CRE-0010
+  - CRE-0011
+  status: PENDING_PRIMARY_SOURCE
+- chain_id: CRE-INT-02
+  era_span: 1867–2026
+  actors: Canada (s. 91(24) / Indian Act) -> nêhiyawak (Plains Cree, Woods Cree &
+    Swampy/Omushkego Cree Nations — SK/MB/AB)
+  mechanism: Charter/treaty/Crown-title capture -> infrastructure corridors -> fast-track
+    federal/provincial overrides
+  benefactors: Mining, energy, rail, hydro, port proponents & institutional lenders
+  cost_bearers: Treaty/title holders, downstream watersheds & taxpayers (remediation)
+  linked_vectors:
+  - CRE-0001
+  - CRE-VEC-0002
+  - CRE-0010
+  - CRE-0011
+  - CRE-0012
+  - CRE-VEC-0001
+  status: PENDING_PRIMARY_SOURCE
+- chain_id: CRE-INT-03
+  era_span: 2012–2026
+  actors: Parliament of Canada -> Major Projects Office -> Industry Associations (MAC/RAC/Enbridge/TC
+    Energy)
+  mechanism: Omnibus deregulation wave (C-38/C-45 -> C-5 -> C-39) compressing statutory
+    environmental & s. 35 review windows
+  benefactors: Commodity exporters, infrastructure funds, equity sponsors
+  cost_bearers: Indigenous technical review capacity & cumulative-effects baselines
+  linked_vectors:
+  - CRE-0001
+  - CRE-VEC-0002
+  - CRE-0010
+  - CRE-0011
+  - CRE-0012
+  status: PENDING_PRIMARY_SOURCE

@@ -9,5 +9,11 @@
   "status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
   "captured_at": "2026-12-30T07:45:28.726761+00:00",
   "vault_indexed_at": "2026-12-30T07:45:28.726761+00:00",
-  "repo_ledger_path": "03_Evidentiary_Exhibits/Immutable_Ledger/BRIEF_CARRY_THE_KETTLE.pdf"
+  "repo_ledger_path": "03_Evidentiary_Exhibits/Immutable_Ledger/BRIEF_CARRY_THE_KETTLE.pdf",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "1073fa2d4c860b1b2a309c7b93b0692ed129612f93ea6573183fd1eb43d7f6ec",
+  "cas_rel": "objects/10/73/1073fa2d4c860b1b2a309c7b93b0692ed129612f93ea6573183fd1eb43d7f6ec.pdf",
+  "cas_bytes": 606465,
+  "cas_ext": ".pdf",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

@@ -9,5 +9,11 @@
   "status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
   "captured_at": "2026-12-30T05:55:46Z",
   "vault_indexed_at": "2026-12-30T07:45:28.718755+00:00",
-  "repo_ledger_path": "03_Evidentiary_Exhibits/Immutable_Ledger/BILL_C69_IAA_HTML.html"
+  "repo_ledger_path": "03_Evidentiary_Exhibits/Immutable_Ledger/BILL_C69_IAA_HTML.html",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "8a7ac283035810b9f3820072e6b289122f3a89966d44f1cfe9253a181275a907",
+  "cas_rel": "objects/8a/7a/8a7ac283035810b9f3820072e6b289122f3a89966d44f1cfe9253a181275a907.html",
+  "cas_bytes": 2861508,
+  "cas_ext": ".html",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

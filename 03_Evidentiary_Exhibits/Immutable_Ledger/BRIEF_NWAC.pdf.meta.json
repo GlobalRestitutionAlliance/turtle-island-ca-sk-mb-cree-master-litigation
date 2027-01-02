@@ -9,5 +9,11 @@
   "status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
   "captured_at": "2026-12-30T07:45:28.730759+00:00",
   "vault_indexed_at": "2026-12-30T07:45:28.730759+00:00",
-  "repo_ledger_path": "03_Evidentiary_Exhibits/Immutable_Ledger/BRIEF_NWAC.pdf"
+  "repo_ledger_path": "03_Evidentiary_Exhibits/Immutable_Ledger/BRIEF_NWAC.pdf",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "e19ab47a277a3f09efbc7ad93652683d02fce65ff9e2bdb340a15ca35485853e",
+  "cas_rel": "objects/e1/9a/e19ab47a277a3f09efbc7ad93652683d02fce65ff9e2bdb340a15ca35485853e.pdf",
+  "cas_bytes": 142937,
+  "cas_ext": ".pdf",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

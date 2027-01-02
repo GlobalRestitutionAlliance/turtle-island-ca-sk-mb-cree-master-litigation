@@ -9,5 +9,11 @@
   "status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
   "captured_at": "2026-12-30T05:55:45Z",
   "vault_indexed_at": "2026-12-30T07:45:28.714754+00:00",
-  "repo_ledger_path": "03_Evidentiary_Exhibits/Immutable_Ledger/BILL_C15_UNDRIP_HTML.html"
+  "repo_ledger_path": "03_Evidentiary_Exhibits/Immutable_Ledger/BILL_C15_UNDRIP_HTML.html",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "612ddbde699159eebdb92de1f27b2933e29351ed9807a7c4cfd4b1f3c1baf88e",
+  "cas_rel": "objects/61/2d/612ddbde699159eebdb92de1f27b2933e29351ed9807a7c4cfd4b1f3c1baf88e.html",
+  "cas_bytes": 128835,
+  "cas_ext": ".html",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

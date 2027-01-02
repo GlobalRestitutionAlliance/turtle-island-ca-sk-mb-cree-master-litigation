@@ -1,0 +1,56 @@
+vector_index:
+  campaign: turtle-island-ca-sk-mb-cree-master-litigation
+  engine: retroactive_vein_strata_engine v1.0.0
+  stratum: S6_FIRST_COLONIZATION
+  total_vectors: 1
+  last_updated: '2026-12-30T07:46:59.545049+00:00'
+  vectors:
+  - vector_id: CRE-0013
+    vector_name: 1670 HBC Charter, York Factory (1682) & Henry Kelsey (1690-92)
+    historical_date: 1670-1692
+    year_start: 1670
+    year_end: 1692
+    era: S6_FIRST_COLONIZATION
+    category: Earliest European Colonization (nêhiyawak)
+    significance: CRITICAL
+    stratum: S6_FIRST_COLONIZATION
+    sector: CA_Strata
+    description: HBC Charter claimed Omushkego/Plains Cree watersheds; York Factory (1682) & Henry Kelsey (1690-92)
+      established direct London corporate trade links initiating centuries of displacement, epidemic shocks & resource
+      extraction.
+    actors_and_roles:
+    - name: Hudson's Bay Company (Henry Kelsey)
+      category: CORPORATION
+      role: Chartered monopolist
+      interest: Interior fur monopoly
+    follow_the_money: Trade-good asymmetry transferring fur surplus to London shareholders.
+    motive_and_quid_pro_quo: Circumvent French middlemen via Hudson Bay.
+    beneficiaries_and_losers:
+      winners:
+      - HBC shareholders
+      losers:
+      - Omushkego, Woods & Plains Cree nations
+      successors: []
+    timeline_links:
+      antecedents:
+      - 1670 HBC Royal Charter & 1690-1692 Henry Kelsey
+      aftermath:
+      - Bill C-39 (S.C. 2026, c. 36) & 2026 Hydro/Uranium/Churchill/Trunkline Corridors
+      modern_successors:
+      - Ongoing data-gathering & counsel-review draft
+    linked_vectors:
+    - CRE-0009
+    - CRE-VEC-0001
+    primary_source: HBC Archives (cross-ref prairies-metis MET-SRC-027)
+    corroborating_sources: turtle-island-ca-nu-nunavut-inuit-master-litigation
+    source_families:
+    - government_archive
+    - research_lead
+    citation: 1670 HBC Charter, York Factory (1682) & Henry Kelsey (1690-92) (PENDING_PRIMARY_SOURCE)
+    evidence_hook: Data-gathering & counsel-review draft lead (not verified, not adjudicated).
+    source_artifact_id: null
+    sha256_hash: null
+    status: PENDING_PRIMARY_SOURCE
+    traceability_tier: 2
+    hardened_date: '2026-12-30'
+    vein_node: true

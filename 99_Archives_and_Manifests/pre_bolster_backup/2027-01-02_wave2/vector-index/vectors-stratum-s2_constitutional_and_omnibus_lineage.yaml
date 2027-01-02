@@ -1,0 +1,122 @@
+vector_index:
+  campaign: turtle-island-ca-sk-mb-cree-master-litigation
+  engine: retroactive_vein_strata_engine v1.0.0
+  stratum: S2_CONSTITUTIONAL_AND_OMNIBUS_LINEAGE
+  total_vectors: 2
+  last_updated: '2026-12-30T07:46:59.545049+00:00'
+  vectors:
+  - vector_id: CRE-0006
+    vector_name: Bills C-38 (2012) & C-45 / Bill C-69 (2019) — Omnibus Deregulation Cycle & Mikisew Cree (2018 SCC
+      40)
+    historical_date: 2012-2019
+    year_start: 2012
+    year_end: 2019
+    era: S2_CONSTITUTIONAL_AND_OMNIBUS_LINEAGE
+    category: Legislative Predecessor Cycle
+    significance: HIGH
+    stratum: S2_CONSTITUTIONAL_AND_OMNIBUS_LINEAGE
+    sector: CA_Strata
+    description: The 2012 omnibus bills (C-38, S.C. 2012, c. 19; C-45) gutted federal environmental assessment,
+      Fisheries Act, and Navigable Waters protections, triggering Mikisew Cree First Nation v. Canada (2018 SCC
+      40) on whether Parliament owes a duty to consult in lawmaking. Bill C-69 (2019) partially restored IAA review
+      before Bills C-5 (2025) and C-39 (2026) re-compressed timelines.
+    actors_and_roles:
+    - name: Supreme Court of Canada
+      category: COURT
+      role: Decided Mikisew Cree 2018 SCC 40
+      interest: Separation of powers vs Honour of the Crown
+    - name: Mikisew Cree First Nation
+      category: FIRST_NATION
+      role: Appellant & CC39 brief filer
+      interest: Protect treaty waters & lawmaking consultation
+    follow_the_money: 2012–2026 deregulation cycle shifts cumulative-effects monitoring costs off industry and onto
+      Treaty holders.
+    motive_and_quid_pro_quo: Cyclically weaken federal environmental gates during commodity/trade-corridor expansion
+      waves.
+    beneficiaries_and_losers:
+      winners:
+      - Extractive & corridor industries
+      losers:
+      - nêhiyawak (Plains Cree, Woods Cree & Swampy/Omushkego Cree Nations — SK/MB/AB)
+      - Treaty 8 & riverine First Nations
+      successors: []
+    timeline_links:
+      antecedents:
+      - 1670 HBC Royal Charter & 1690-1692 Henry Kelsey
+      aftermath:
+      - Bill C-39 (S.C. 2026, c. 36) & 2026 Hydro/Uranium/Churchill/Trunkline Corridors
+      modern_successors:
+      - Ongoing data-gathering & counsel-review draft
+    linked_vectors:
+    - CRE-0001
+    - CRE-0004
+    - CRE-0005
+    - CRE-0007
+    primary_source: S.C. 2012, c. 19 & S.C. 2019, c. 28 (local vault); 2018 SCC 40
+    corroborating_sources: turtle-island-ca-nu-nunavut-inuit-master-litigation
+    source_families:
+    - government_archive
+    - research_lead
+    citation: Jobs, Growth and Long-term Prosperity Act, S.C. 2012, c. 19; Impact Assessment Act, S.C. 2019, c.
+      28; Mikisew Cree First Nation v. Canada, 2018 SCC 40
+    evidence_hook: Data-gathering & counsel-review draft lead (not verified, not adjudicated).
+    source_artifact_id: BILL_C38_2012_HTML;BILL_C69_IAA_HTML;BRIEF_MIKISEW_CREE
+    sha256_hash: 182190842e7191a284955d05735de01b2f87152969ae555affb6a80e7141d53a
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    traceability_tier: 2
+    hardened_date: '2026-12-30'
+    vein_node: false
+  - vector_id: CRE-0007
+    vector_name: Constitution Act, 1982 s. 35 & Duty to Consult Jurisprudence (Haida, Tsilhqot'in, Delgamuukw, Clyde
+      River)
+    historical_date: 1982-2024
+    year_start: 1982
+    year_end: 2024
+    era: S2_CONSTITUTIONAL_AND_OMNIBUS_LINEAGE
+    category: Constitutional Shield
+    significance: CRITICAL
+    stratum: S2_CONSTITUTIONAL_AND_OMNIBUS_LINEAGE
+    sector: CA_Strata
+    description: Section 35(1) recognizes and affirms existing Aboriginal and treaty rights. Subsequent SCC jurisprudence
+      (Delgamuukw [1997] 3 S.C.R. 1010; Haida Nation 2004 SCC 73; Tsilhqot'in 2014 SCC 44; Clyde River 2017 SCC
+      40; Shot Both Sides 2024 SCC 12) anchors the Honour of the Crown and duty to consult/accommodate.
+    actors_and_roles:
+    - name: Supreme Court of Canada
+      category: COURT
+      role: Constitutional arbiter
+      interest: Reconciliation of Crown sovereignty with pre-existing Indigenous rights
+    follow_the_money: Defines whether projects must bear accommodation, revenue-sharing, or injunction/delay risks.
+    motive_and_quid_pro_quo: Reconcile prior Indigenous occupation with Crown asserted sovereignty without ceding
+      Crown radical title.
+    beneficiaries_and_losers:
+      winners:
+      - Procedural protection framework (partial)
+      losers:
+      - nêhiyawak (Plains Cree, Woods Cree & Swampy/Omushkego Cree Nations — SK/MB/AB)
+      - Litigation cost-bearers waiting decades for judicial vindication
+      successors: []
+    timeline_links:
+      antecedents:
+      - 1670 HBC Royal Charter & 1690-1692 Henry Kelsey
+      aftermath:
+      - Bill C-39 (S.C. 2026, c. 36) & 2026 Hydro/Uranium/Churchill/Trunkline Corridors
+      modern_successors:
+      - Ongoing data-gathering & counsel-review draft
+    linked_vectors:
+    - CRE-0001
+    - CRE-0006
+    - CRE-0008
+    primary_source: Supreme Court of Canada official reports (cross-ref prairies-metis/nunavut ledgers)
+    corroborating_sources: turtle-island-ca-nu-nunavut-inuit-master-litigation
+    source_families:
+    - government_archive
+    - research_lead
+    citation: Constitution Act, 1982, s. 35; Haida Nation v. British Columbia, 2004 SCC 73; Delgamuukw v. British
+      Columbia, [1997] 3 S.C.R. 1010
+    evidence_hook: Data-gathering & counsel-review draft lead (not verified, not adjudicated).
+    source_artifact_id: BILL_C15_UNDRIP_HTML
+    sha256_hash: 612ddbde699159eebdb92de1f27b2933e29351ed9807a7c4cfd4b1f3c1baf88e
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    traceability_tier: 2
+    hardened_date: '2026-12-30'
+    vein_node: false

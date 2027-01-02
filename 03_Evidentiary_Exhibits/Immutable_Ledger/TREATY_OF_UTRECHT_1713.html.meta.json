@@ -9,5 +9,11 @@
   "status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
   "captured_at": "2026-12-30T07:45:28.719754+00:00",
   "vault_indexed_at": "2026-12-30T07:45:28.719754+00:00",
-  "repo_ledger_path": "03_Evidentiary_Exhibits/Immutable_Ledger/TREATY_OF_UTRECHT_1713.html"
+  "repo_ledger_path": "03_Evidentiary_Exhibits/Immutable_Ledger/TREATY_OF_UTRECHT_1713.html",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "9cfc6f4491a3cc1b50ccf6b2b2af4d771bb9b028dccb07e405d94768aad67236",
+  "cas_rel": "objects/9c/fc/9cfc6f4491a3cc1b50ccf6b2b2af4d771bb9b028dccb07e405d94768aad67236.html",
+  "cas_bytes": 8436,
+  "cas_ext": ".html",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }
